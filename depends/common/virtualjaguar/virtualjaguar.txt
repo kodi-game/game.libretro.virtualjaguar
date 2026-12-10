@@ -1,1 +1,1 @@
-virtualjaguar https://github.com/libretro/virtualjaguar-libretro/archive/767e1d347ef8b476a9be38497180736c7997d044.tar.gz
+virtualjaguar https://github.com/libretro/virtualjaguar-libretro/archive/cf21e71681b244439e17762811c52b12cd534c64.tar.gz

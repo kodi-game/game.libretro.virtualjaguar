@@ -2230,6 +2230,29 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
+				<setting id="virtualjaguar_jgd_sd_timing" type="string" label="30442" help="30443">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="virtualjaguar_hw_hazards" type="string" label="30444" help="30445">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30129">disabled</option>
+							<option label="30446">warn</option>
+							<option label="30447">strict</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 				<setting id="virtualjaguar_cd_trace" type="string" label="30065" help="30337">
 					<level>0</level>
 					<default>disabled</default>
@@ -2420,13 +2443,14 @@
 		</category>
 		<category id="accuracy" label="30373" help="30374">
 			<group id="1">
-				<setting id="virtualjaguar_dram_timing" type="string" label="30058" help="30375">
+				<setting id="virtualjaguar_dram_timing" type="string" label="30058" help="30448">
 					<level>0</level>
 					<default>disabled</default>
 					<constraints>
 						<options>
 							<option label="13106">disabled</option>
 							<option label="305">enabled</option>
+							<option label="30449">measured</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />

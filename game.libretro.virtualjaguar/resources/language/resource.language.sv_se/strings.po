@@ -1073,10 +1073,6 @@ msgctxt "#30374"
 msgid "Make the emulator slower and more like real silicon. The opposite of Speed above: these exist because parts of the machine are modelled as free, which lets some games run too fast. Still being calibrated."
 msgstr "Gör emulatorn långsammare och mer lik verkligt kisel. Motsatsen till hastighet ovan: dessa finns eftersom delar av maskinen modelleras som kostnadsfria, vilket låter vissa spel köras för snabbt. Kalibreras fortfarande."
 
-msgctxt "#30375"
-msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
-msgstr "Belasta GPU:n och 68000 med realistisk DRAM-åtkomsttid när de lämnar sina lokala bussar, så att maskinvarutidsstyrda spel (Doom-klass) följer verklig maskinvara närmare. Varje processor betalar endast sina egna kostnader, så den relativa CPU/GPU-tidtagningen bevaras. Kalibreras fortfarande. Inaktiverar snabbspolning av DSP-tomgångsslinga när funktionen är aktiverad."
-
 msgctxt "#30377"
 msgid "Restart required: applied when content is loaded. Render internally at a multiple of the Jaguar's native resolution. Presentation only: the game-visible framebuffer and all emulation timing are unchanged. Combines with True Color."
 msgstr "Omstart krävs: tillämpas när innehåll läses in. Rendera internt med en multipel av Jaguars ursprungliga upplösning. Den bildbuffert som spelet ser och all emuleringstidtagning är oförändrade."
@@ -1336,6 +1332,10 @@ msgstr "Musresponskurva (Y)"
 msgctxt "#30441"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render the same scene every engine cycle while the player is idle). Output is bit-identical by construction. Enabled per title via the enhancement database; not available for CD content. 'Verify' never skips -- it runs every would-be skip and logs any divergence, for validating new titles."
 msgstr ""
+
+#~ msgctxt "#30375"
+#~ msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
+#~ msgstr "Belasta GPU:n och 68000 med realistisk DRAM-åtkomsttid när de lämnar sina lokala bussar, så att maskinvarutidsstyrda spel (Doom-klass) följer verklig maskinvara närmare. Varje processor betalar endast sina egna kostnader, så den relativa CPU/GPU-tidtagningen bevaras. Kalibreras fortfarande. Inaktiverar snabbspolning av DSP-tomgångsslinga när funktionen är aktiverad."
 
 #~ msgctxt "#30076"
 #~ msgid "GPU Pipeline Timing (Experimental)"

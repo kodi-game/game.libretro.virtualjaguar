@@ -1073,10 +1073,6 @@ msgctxt "#30374"
 msgid "Make the emulator slower and more like real silicon. The opposite of Speed above: these exist because parts of the machine are modelled as free, which lets some games run too fast. Still being calibrated."
 msgstr "Rende l'emulatore più lento e più simile al silicio reale. È l'opposto di velocità qui sopra: esistono perché alcune parti della macchina sono modellate come gratuite, e questo fa girare alcuni giochi troppo velocemente. Ancora in fase di calibrazione."
 
-msgctxt "#30375"
-msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
-msgstr "Addebita a GPU e 68000 un tempo realistico di accesso DRAM quando escono dai loro bus locali, regolando i giochi temporizzati sull'hardware (classe Doom) più vicino all'hardware reale. Ogni processore paga solo i propri costi, quindi la temporizzazione relativa CPU/GPU viene preservata. Ancora in fase di calibrazione. Quando è abilitato disattiva l'avanzamento rapido dei loop di inattività del DSP."
-
 msgctxt "#30377"
 msgid "Restart required: applied when content is loaded. Render internally at a multiple of the Jaguar's native resolution. Presentation only: the game-visible framebuffer and all emulation timing are unchanged. Combines with True Color."
 msgstr "Richiede il riavvio: applicata al caricamento del contenuto. Renderizza internamente a un multiplo della risoluzione nativa del Jaguar. Solo presentazione: il framebuffer visibile al gioco e tutte le temporizzazioni dell'emulazione restano invariati. Si combina con True Color."
@@ -1336,6 +1332,10 @@ msgstr "Curva di risposta mouse (Y)"
 msgctxt "#30441"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render the same scene every engine cycle while the player is idle). Output is bit-identical by construction. Enabled per title via the enhancement database; not available for CD content. 'Verify' never skips -- it runs every would-be skip and logs any divergence, for validating new titles."
 msgstr "Salta i blit i cui input sono dimostrabilmente invariati rispetto a un blit identico precedente (alcuni titoli ridisegnano la stessa scena a ogni ciclo del motore mentre il giocatore è fermo). L'uscita è identica bit per bit per costruzione. Abilitata per titolo tramite il database dei miglioramenti; non disponibile per i contenuti CD. 'Verifica' non salta mai: esegue ogni salto previsto e registra qualsiasi divergenza, per validare nuovi titoli."
+
+#~ msgctxt "#30375"
+#~ msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
+#~ msgstr "Addebita a GPU e 68000 un tempo realistico di accesso DRAM quando escono dai loro bus locali, regolando i giochi temporizzati sull'hardware (classe Doom) più vicino all'hardware reale. Ogni processore paga solo i propri costi, quindi la temporizzazione relativa CPU/GPU viene preservata. Ancora in fase di calibrazione. Quando è abilitato disattiva l'avanzamento rapido dei loop di inattività del DSP."
 
 #~ msgctxt "#30289"
 #~ msgid "Render internally at a multiple of the Jaguar's native resolution. Applied when content is loaded; changing it mid-game takes effect on restart. Presentation only: the game-visible framebuffer and all emulation timing are unchanged. Combines with True Color."

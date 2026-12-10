@@ -1073,10 +1073,6 @@ msgctxt "#30374"
 msgid "Make the emulator slower and more like real silicon. The opposite of Speed above: these exist because parts of the machine are modelled as free, which lets some games run too fast. Still being calibrated."
 msgstr "Zpomalit emulátor a přiblížit jej skutečnému čipu. Opačný účel než výše uvedená kategorie Rychlost: tyto volby existují proto, že některé části stroje jsou modelovány bez časových nákladů a některé hry tak mohou běžet příliš rychle. Kalibrace dosud probíhá."
 
-msgctxt "#30375"
-msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
-msgstr "Započítávat GPU a 68000 realistickou dobu přístupu k DRAM, jakmile opustí své lokální sběrnice, a přiblížit tak tempo her závislých na časování hardwaru (třída Doom) skutečnému zařízení. Každý procesor hradí pouze vlastní náklady, takže vzájemné časování CPU/GPU zůstává zachováno. Kalibrace dosud probíhá. Při zapnutí vypíná rychlý průchod nečinnými smyčkami DSP."
-
 msgctxt "#30377"
 msgid "Restart required: applied when content is loaded. Render internally at a multiple of the Jaguar's native resolution. Presentation only: the game-visible framebuffer and all emulation timing are unchanged. Combines with True Color."
 msgstr "Vyžaduje restart: použije se při načtení obsahu. Vykreslovat interně v násobku nativního rozlišení Jaguaru. Mění se pouze zobrazení: framebuffer viditelný pro hru i veškeré časování emulace zůstávají beze změny. Lze kombinovat s True Color."
@@ -1336,6 +1332,10 @@ msgstr "Křivka odezvy myši (Y)"
 msgctxt "#30441"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render the same scene every engine cycle while the player is idle). Output is bit-identical by construction. Enabled per title via the enhancement database; not available for CD content. 'Verify' never skips -- it runs every would-be skip and logs any divergence, for validating new titles."
 msgstr "Přeskakovat blity, jejichž vstupy se od dřívějšího totožného blitu prokazatelně nezměnily (některé tituly znovu vykreslují stejnou scénu v každém cyklu enginu, když hráč nic nedělá). Výstup je z principu bitově totožný. Funkce se zapíná pro jednotlivé tituly prostřednictvím databáze vylepšení. Pro obsah CD není k dispozici. Režim „Ověřit“ nikdy nic nepřeskakuje – provede každý blit, který by se jinak přeskočil, a do protokolu zaznamená případné odchylky. Slouží k ověřování nových titulů."
+
+#~ msgctxt "#30375"
+#~ msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
+#~ msgstr "Započítávat GPU a 68000 realistickou dobu přístupu k DRAM, jakmile opustí své lokální sběrnice, a přiblížit tak tempo her závislých na časování hardwaru (třída Doom) skutečnému zařízení. Každý procesor hradí pouze vlastní náklady, takže vzájemné časování CPU/GPU zůstává zachováno. Kalibrace dosud probíhá. Při zapnutí vypíná rychlý průchod nečinnými smyčkami DSP."
 
 #~ msgctxt "#30006"
 #~ msgid "Port 1 > Numpad Buttons to Keyboard Keys"
