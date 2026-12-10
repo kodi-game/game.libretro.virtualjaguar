@@ -1333,9 +1333,37 @@ msgctxt "#30441"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render the same scene every engine cycle while the player is idle). Output is bit-identical by construction. Enabled per title via the enhancement database; not available for CD content. 'Verify' never skips -- it runs every would-be skip and logs any divergence, for validating new titles."
 msgstr "Přeskakovat blity, jejichž vstupy se od dřívějšího totožného blitu prokazatelně nezměnily (některé tituly znovu vykreslují stejnou scénu v každém cyklu enginu, když hráč nic nedělá). Výstup je z principu bitově totožný. Funkce se zapíná pro jednotlivé tituly prostřednictvím databáze vylepšení. Pro obsah CD není k dispozici. Režim „Ověřit“ nikdy nic nepřeskakuje – provede každý blit, který by se jinak přeskočil, a do protokolu zaznamená případné odchylky. Slouží k ověřování nových titulů."
 
-#~ msgctxt "#30375"
-#~ msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
-#~ msgstr "Započítávat GPU a 68000 realistickou dobu přístupu k DRAM, jakmile opustí své lokální sběrnice, a přiblížit tak tempo her závislých na časování hardwaru (třída Doom) skutečnému zařízení. Každý procesor hradí pouze vlastní náklady, takže vzájemné časování CPU/GPU zůstává zachováno. Kalibrace dosud probíhá. Při zapnutí vypíná rychlý průchod nečinnými smyčkami DSP."
+msgctxt "#30442"
+msgid "GameDrive SD Card Timing (Developers)"
+msgstr ""
+
+msgctxt "#30443"
+msgid "For homebrew developers: make the GameDrive's SD card calls take as long as they do on a console (measured on an NTSC Jaguar: a read costs about 1 ms a call plus 3.3 us a byte, some 300 KB a second; a seek 3.7 ms; an open 7 ms). Off, they complete at once, so a program that reads the card while it runs looks faster here than it is. Interrupts run during a call, as on the console. Takes effect when the program next installs the GameDrive BIOS, normally at its start."
+msgstr ""
+
+msgctxt "#30444"
+msgid "Hardware Hazard Checks (Developers)"
+msgstr ""
+
+msgctxt "#30445"
+msgid "For homebrew developers: watch for code the Atari documentation says is unreliable on a real console, which this core otherwise runs cleanly. 'Warn' logs each place once and changes nothing. 'Strict' also makes it fail the way the console can, so a hazard shows up here instead of only on hardware. Checked now: a GPU/DSP flags store in the delay slot of a taken jump that switches the register bank (the branch target can run in the old bank; JTRM v8 p.140), an indexed load/store in a jump's delay slot with interrupts enabled (warned only), and GameDrive calls the real cartridge hangs on (a read into a buffer not on a 4-byte boundary, a read past the end of a file, a sixth open file, a second debug string with nothing reading the USB port). Leave Off for playing games."
+msgstr ""
+
+msgctxt "#30446"
+msgid "Warn"
+msgstr ""
+
+msgctxt "#30447"
+msgid "Strict"
+msgstr ""
+
+msgctxt "#30448"
+msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. 'Measured' uses 68000 bus and Object Processor costs fitted to a real NTSC Jaguar (jaguar-hw-probe). Switches off DSP Idle-Loop Fast-Forward while enabled."
+msgstr ""
+
+msgctxt "#30449"
+msgid "Measured (real Jaguar)"
+msgstr ""
 
 #~ msgctxt "#30006"
 #~ msgid "Port 1 > Numpad Buttons to Keyboard Keys"
@@ -1776,6 +1804,10 @@ msgstr "Přeskakovat blity, jejichž vstupy se od dřívějšího totožného bl
 #~ msgctxt "#30372"
 #~ msgid "Run the GPU and DSP at a multiple of their stock ~26.6 MHz. An enhancement, not an accuracy fix: extra cycles can lift GPU-bound framerates. Audio pacing and timers stay at stock speed, so nothing pitch-shifts. May break titles that depend on stock RISC timing; if an overclocked game misbehaves, try the Hardware Timing options in their own category. Report bugs only at 1x. READ THIS FIRST: anything other than 1x switches OFF DSP Idle-Loop Fast-Forward, which is the larger speed-up on most titles -- so on a DSP-bound game this option makes you SLOWER overall, not faster. Try idle-skip on its own before reaching for this. The M68K scale does not have that side effect."
 #~ msgstr "Spustit GPU a DSP na násobku jejich standardní frekvence ~26,6 MHz. Jde o vylepšení, nikoli opravu přesnosti: dodatečné cykly mohou zvýšit snímkovou frekvenci tam, kde výkon omezuje GPU. Časování zvuku a časovače zůstávají na standardní rychlosti, takže se nemění výška tónu. Může narušit tituly závislé na standardním časování RISC; pokud se přetaktovaná hra chová nesprávně, zkuste volby Časování hardwaru v jejich vlastní kategorii. Chyby hlaste pouze při 1×. ČTĚTE NEJDŘÍVE: jakákoli hodnota jiná než 1× VYPNE rychlý průchod nečinnými smyčkami DSP, který u většiny titulů přináší větší zrychlení. U hry omezené výkonem DSP vás proto tato volba celkově ZPOMALÍ, nikoli zrychlí. Nejprve vyzkoušejte samotné přeskakování nečinných smyček. Násobič M68K tento vedlejší účinek nemá."
+
+#~ msgctxt "#30375"
+#~ msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
+#~ msgstr "Započítávat GPU a 68000 realistickou dobu přístupu k DRAM, jakmile opustí své lokální sběrnice, a přiblížit tak tempo her závislých na časování hardwaru (třída Doom) skutečnému zařízení. Každý procesor hradí pouze vlastní náklady, takže vzájemné časování CPU/GPU zůstává zachováno. Kalibrace dosud probíhá. Při zapnutí vypíná rychlý průchod nečinnými smyčkami DSP."
 
 #~ msgctxt "#30376"
 #~ msgid "Model the GPU's real instruction costs: the single external-memory gateway, the register score-board and ALU interlocks. The emulated GPU otherwise finishes renders 2-4x faster than silicon, which makes loops paced on render completion (Doom's menus and demo, Hover Strike) run too fast. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
