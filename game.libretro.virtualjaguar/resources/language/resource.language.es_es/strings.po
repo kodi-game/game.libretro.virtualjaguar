@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.virtualjaguar\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-18 17:10+0000\n"
+"PO-Revision-Date: 2026-12-18 18:03+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-virtualjaguar/es_es/>\n"
 "Language: es_es\n"
@@ -31,11 +31,11 @@ msgstr "PAL (Reiniciar)"
 
 msgctxt "#30005"
 msgid "Enable Core Options Remapping"
-msgstr "Activar Remapeado de Opciones de Core"
+msgstr "Activar Reasignación desde las Opciones del Núcleo"
 
 msgctxt "#30056"
 msgid "Crash Detect"
-msgstr "Detección de Colisión"
+msgstr "Detección de Bloqueos"
 
 msgctxt "#30057"
 msgid "Blitter"
@@ -43,7 +43,7 @@ msgstr "Blitter"
 
 msgctxt "#30058"
 msgid "DRAM Timing (Experimental)"
-msgstr "Sincronización DRAM (Experimental)"
+msgstr "Temporización de DRAM (Experimental)"
 
 msgctxt "#30059"
 msgid "M68K Clock Scale (Overclock)"
@@ -55,7 +55,7 @@ msgstr "Escala de Reloj RISC (GPU/DSP) (Overclock)"
 
 msgctxt "#30062"
 msgid "Network Link Host (TCP Client)"
-msgstr "Equipo de Enlace de Red (Cliente TCP)"
+msgstr "Host del Enlace de Red (Cliente TCP)"
 
 msgctxt "#30063"
 msgid "Network Link Port"
@@ -67,7 +67,7 @@ msgstr "Ocultación de Latencia de Enlace de Red"
 
 msgctxt "#30065"
 msgid "CD Trace (Diagnostic)"
-msgstr "Traza CD (Diagnóstico)"
+msgstr "Traza de CD (Diagnóstico)"
 
 msgctxt "#30066"
 msgid "BIOS (Cartridges)"
@@ -75,23 +75,23 @@ msgstr "BIOS (Cartuchos)"
 
 msgctxt "#30067"
 msgid "Jaguar GameDrive (Restart)"
-msgstr "Jaguar GameDrive (Reinicio)"
+msgstr "Jaguar GameDrive (Reiniciar)"
 
 msgctxt "#30068"
 msgid "CD BIOS Type (Restart)"
-msgstr "Tipo de CD BIOS (Reinicio)"
+msgstr "Tipo de BIOS de CD (Reiniciar)"
 
 msgctxt "#30069"
 msgid "CD Boot Mode (Restart)"
-msgstr "Modo de Arranque CD (Reinicio)"
+msgstr "Modo de Arranque de CD (Reiniciar)"
 
 msgctxt "#30070"
 msgid "CD Read Speed (HLE Boot Mode Only)"
-msgstr "Velocidad de Lectura CD (Solo Modo HLE)"
+msgstr "Velocidad de Lectura de CD (Solo Modo de Arranque HLE)"
 
 msgctxt "#30071"
 msgid "Memory Track (Restart)"
-msgstr "Pista de Memoria (Reinicio)"
+msgstr "Memory Track (Reiniciar)"
 
 msgctxt "#30072"
 msgid "True Color (Gouraud Precision)"
@@ -103,301 +103,303 @@ msgstr "Resolución Interna (Requiere Reinicio)"
 
 msgctxt "#30074"
 msgid "Per-Title Enhancement Defaults"
-msgstr "Mejoras por Defecto Por Título"
+msgstr "Mejoras por Defecto por Título"
 
 msgctxt "#30075"
 msgid "Blit Memoization (Per-Title)"
-msgstr "Blit Memoization (Por Título)"
+msgstr "Memoización de Blits (Por Título)"
 
 msgctxt "#30077"
 msgid "Blitter Bus Timing (Experimental)"
-msgstr "Sincronización de Bus Blitter (Experimental)"
+msgstr "Temporización del Bus del Blitter (Experimental)"
 
 msgctxt "#30078"
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 msgctxt "#30079"
 msgid "Blitter implementation and console video standard."
-msgstr ""
+msgstr "Implementación del blitter y estándar de vídeo de la consola."
 
 msgctxt "#30080"
 msgid "Choose which blitter implementation to use. 'Accurate' is SIMD-accelerated (SSE2 on x86, NEON on ARM) and is the most compatible. 'Fast' is the older blitter; it trades accuracy for extra speed on low-end hardware and breaks some games."
-msgstr ""
+msgstr "Elige la implementación del blitter. 'Preciso' está acelerado por SIMD (SSE2 en x86, NEON en ARM) y es el más compatible. 'Rápido' es el blitter antiguo; sacrifica precisión a cambio de más velocidad en hardware modesto y hace fallar algunos juegos."
 
 msgctxt "#30081"
 msgid "Accurate"
-msgstr ""
+msgstr "Preciso"
 
 msgctxt "#30082"
 msgid "Fast"
-msgstr ""
+msgstr "Rápido"
 
 msgctxt "#30083"
 msgid "Render gouraud-shaded pixels at full precision (chroma x 24-bit intensity) to reduce banding in 3D games. The game-visible 16-bit framebuffer is unchanged. Applies to CRY 16bpp video modes only."
-msgstr ""
+msgstr "Renderiza los píxeles con sombreado Gouraud a precisión completa (croma x intensidad de 24 bits) para reducir el bandeado en los juegos 3D. El framebuffer de 16 bits visible para el juego no cambia. Solo se aplica a los modos de vídeo CRY de 16bpp."
 
 msgctxt "#30084"
 msgid "Render internally at a multiple of the Jaguar's native resolution. Applied when content is loaded; changing it mid-game takes effect on restart. The game-visible framebuffer and all emulation timing are unchanged. Combines with True Color."
-msgstr ""
+msgstr "Renderiza internamente a un múltiplo de la resolución nativa de la Jaguar. Se aplica al cargar el contenido; si se cambia en mitad de la partida, surte efecto al reiniciar. El framebuffer visible para el juego y toda la temporización de la emulación no cambian. Se combina con Color Verdadero."
 
 msgctxt "#30085"
 msgid "1x (native)"
-msgstr ""
+msgstr "1x (nativa)"
 
 msgctxt "#30086"
 msgid "Apply known-safe enhancement presets automatically for recognized games (e.g. internal resolution or true color for titles verified to benefit). A preset only applies to options you have left at their default value -- any option you change yourself always wins. Disable for stock behaviour on every title."
-msgstr ""
+msgstr "Aplica automáticamente ajustes de mejora seguros y conocidos en los juegos reconocidos (p. ej., resolución interna o color verdadero en los títulos en los que se ha comprobado que mejoran). Un ajuste solo se aplica a las opciones que siguen en su valor por defecto -- cualquier opción cambiada manualmente siempre tiene prioridad. Desactivar para obtener el comportamiento de serie en todos los títulos."
 
 msgctxt "#30087"
 msgid "Per-Title Enhancement Hooks"
-msgstr ""
+msgstr "Ganchos de Mejoras por Título"
 
 msgctxt "#30088"
 msgid "Apply per-game byte patches from the enhancement database to the loaded cartridge image at load time (game-side fixes that no core option can express). Off by default. Each patch verifies the bytes it expects to find and refuses to write anything if they differ, so it can never corrupt a dump it was not written for. Cartridge content only; a change takes effect on restart."
-msgstr ""
+msgstr "Aplica al cargar parches de bytes por juego de la base de datos de mejoras a la imagen de cartucho cargada (correcciones del lado del juego que ninguna opción del núcleo puede expresar). Desactivado por defecto. Cada parche comprueba los bytes que espera encontrar y no escribe nada si son distintos, por lo que nunca puede dañar un volcado para el que no se escribió. Solo contenido en cartucho; los cambios surten efecto al reiniciar."
 
 msgctxt "#30089"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render an identical scene every engine cycle while the player is idle). Output is bit-identical by construction; enabled per title via the enhancement database. Verify mode never skips - it executes every would-be skip and logs any divergence (for validating new titles). Not available for CD content."
-msgstr ""
+msgstr "Omite los blits cuyas entradas no han cambiado de forma demostrable desde un blit idéntico anterior (algunos títulos vuelven a renderizar una escena idéntica en cada ciclo del motor mientras el jugador está inactivo). La salida es idéntica bit a bit por diseño; se activa por título mediante la base de datos de mejoras. El modo Verificar nunca omite nada - ejecuta cada blit que se omitiría y registra cualquier diferencia (para validar títulos nuevos). No disponible para contenido en CD."
 
 msgctxt "#30090"
 msgid "Disabled"
-msgstr ""
+msgstr "Desactivado"
 
 msgctxt "#30091"
 msgid "Enabled"
-msgstr ""
+msgstr "Activado"
 
 msgctxt "#30092"
 msgid "Verify (debug, no speedup)"
-msgstr ""
+msgstr "Verificar (depuración, sin aceleración)"
 
 msgctxt "#30093"
 msgid "Texture Replacement"
-msgstr ""
+msgstr "Sustitución de Texturas"
 
 msgctxt "#30094"
 msgid "Present community texture-pack art in place of the title's own blitter tiles (issue #369). Packs live in <system dir>/vj_texpacks/<cart CRC32>/, named by the same hashes Texture Dump Mode writes. Presentation-only: the emulated machine, savestates and netplay are bit-identical with or without a pack. Shown only when a pack directory exists for the loaded title."
-msgstr ""
+msgstr "Muestra los gráficos de packs de texturas de la comunidad en lugar de los tiles del blitter del propio título (issue #369). Los packs están en <system dir>/vj_texpacks/<cart CRC32>/, con los mismos hashes que escribe el Modo de Volcado de Texturas. Solo afecta a la presentación: la máquina emulada, los guardados rápidos y el netplay son idénticos bit a bit con o sin pack. Solo se muestra si existe un directorio de pack para el título cargado."
 
 msgctxt "#30096"
 msgid "BIOS & Boot"
-msgstr ""
+msgstr "BIOS y Arranque"
 
 msgctxt "#30097"
 msgid "How cartridges boot: emulated (HLE) BIOS services or the real Jaguar boot ROM."
-msgstr ""
+msgstr "Cómo arrancan los cartuchos: servicios de BIOS emulados (HLE) o la ROM de arranque real de la Jaguar."
 
 msgctxt "#30098"
 msgid "Which BIOS a CARTRIDGE boots with. 'HLE' has the core emulate the BIOS setup and services itself, which lets most commercial titles boot faster and skips the boot animation. 'Real' runs the actual Jaguar boot ROM, which some titles require. Both boot ROM images are built into the core, so neither setting needs a file; the one exception is an optional jagboot_m.rom in the system directory, which overrides the embedded Model-M image. GPU-only/jagcrypt carts (BootIntro demos) auto-enable the real boot ROM even when this is set to HLE -- they contain no 68K program for HLE to start. Ignored for CD content: there, 'CD Boot Mode' decides and turns the boot ROM on or off to match."
-msgstr ""
+msgstr "BIOS con la que arranca un CARTUCHO. Con 'HLE' el propio núcleo emula la configuración y los servicios de la BIOS, lo que permite que la mayoría de los títulos comerciales arranquen más rápido y omite la animación de arranque. 'Real' ejecuta la ROM de arranque real de la Jaguar, que algunos títulos requieren. Las dos imágenes de ROM de arranque están integradas en el núcleo, así que ningún ajuste necesita archivos; la única excepción es un jagboot_m.rom opcional en el directorio system, que sustituye la imagen Modelo M integrada. Los cartuchos solo GPU/jagcrypt (demos BootIntro) activan automáticamente la ROM de arranque real aunque esto esté en HLE -- no contienen ningún programa 68K que HLE pueda iniciar. Se ignora con contenido en CD: ahí decide 'Modo de Arranque de CD', que activa o desactiva la ROM de arranque según corresponda."
 
 msgctxt "#30099"
 msgid "HLE"
-msgstr ""
+msgstr "HLE"
 
 msgctxt "#30100"
 msgid "Real"
-msgstr ""
+msgstr "Real"
 
 msgctxt "#30101"
 msgid "Cart BIOS Type (Restart)"
-msgstr ""
+msgstr "Tipo de BIOS de Cartucho (Reiniciar)"
 
 msgctxt "#30102"
 msgid "Which console boot ROM a CARTRIDGE uses when 'BIOS (Cartridges)' is Real, or when a GPU-only/jagcrypt cart auto-enables the boot ROM. 'Series K' is the original Jaguar. 'Model M' is the later revision (patch address $4804) that most size-coded BootIntros are built for. Both images are built into the core. 'Custom' loads a 128 KB image from the system directory: jagboot.rom, boot.rom, boot0.rom, or a named '[BIOS] Atari Jaguar...' file, identified by checksum and logged; falls back to Series K if none is found. A jagboot_m.rom in the system directory overrides the embedded Model-M image. Ignored for CD content."
-msgstr ""
+msgstr "ROM de arranque de la consola que usa un CARTUCHO cuando 'BIOS (Cartuchos)' está en Real, o cuando un cartucho solo GPU/jagcrypt activa automáticamente la ROM de arranque. 'Serie K' es la Jaguar original. 'Modelo M' es la revisión posterior (dirección de parche $4804) para la que están hechas la mayoría de las BootIntros de tamaño reducido. Las dos imágenes están integradas en el núcleo. 'Personalizado' carga una imagen de 128 KB del directorio system: jagboot.rom, boot.rom, boot0.rom o un archivo con nombre '[BIOS] Atari Jaguar...', identificada por suma de comprobación y registrada; si no encuentra ninguna, recurre a Serie K. Un jagboot_m.rom en el directorio system sustituye la imagen Modelo M integrada. Se ignora con contenido en CD."
 
 msgctxt "#30103"
 msgid "Series K"
-msgstr ""
+msgstr "Serie K"
 
 msgctxt "#30104"
 msgid "Model M"
-msgstr ""
+msgstr "Modelo M"
 
 msgctxt "#30105"
 msgid "Custom (external file)"
-msgstr ""
+msgstr "Personalizado (archivo externo)"
 
 msgctxt "#30106"
 msgid "Emulate the Jaguar GameDrive (JagGD) flash cartridge: its detection/install interface and 1 MB bank switching of up to 16 MB of cart SDRAM. 'Auto' turns it on only for ROM images larger than the 6 MB cartridge window. 'Enabled' forces it on for smaller images too, for GD-locked homebrew that refuses to boot without the cart (equivalent to BigPEmu's Force JGD). Without it, GD-locked titles hang at boot exactly as on a stock console."
-msgstr ""
+msgstr "Emula el cartucho flash Jaguar GameDrive (JagGD): su interfaz de detección/instalación y la conmutación de bancos de 1 MB de hasta 16 MB de SDRAM del cartucho. 'Automático' lo activa solo con imágenes ROM mayores que la ventana de cartucho de 6 MB. 'Activado' lo fuerza también con imágenes más pequeñas, para homebrew bloqueado por GD que no arranca sin el cartucho (equivale a Force JGD de BigPEmu). Sin él, los títulos bloqueados por GD se cuelgan al arrancar, igual que en una consola de serie."
 
 msgctxt "#30107"
 msgid "Auto (images over 6 MB)"
-msgstr ""
+msgstr "Automático (imágenes de más de 6 MB)"
 
 msgctxt "#30108"
 msgid "Enabled (force, for GD-locked images)"
-msgstr ""
+msgstr "Activado (forzado, para imágenes bloqueadas por GD)"
 
 msgctxt "#30109"
 msgid "CD-ROM"
-msgstr ""
+msgstr "CD-ROM"
 
 msgctxt "#30110"
 msgid "Jaguar CD boot path, CD BIOS selection and drive read speed. Only applies to CD content."
-msgstr ""
+msgstr "Ruta de arranque de la Jaguar CD, selección de la BIOS de CD y velocidad de lectura de la unidad. Solo se aplica al contenido en CD."
 
 msgctxt "#30111"
 msgid "Which CD BIOS the real-BIOS boot path uses. 'Retail' is the standard consumer BIOS; 'Developer' is the dev-kit BIOS, which applies less strict disc checks and can boot images the retail BIOS refuses. Both are built into the core, so no files are required. CD BIOS ROM files in the system directory are preferred over the embedded images, and this selection picks which file wins when both types are present. Only has an effect when 'CD Boot Mode' is 'Real BIOS' or 'Auto' -- the HLE boot path never runs a CD BIOS."
-msgstr ""
+msgstr "BIOS de CD que usa el arranque con BIOS real. 'Comercial' es la BIOS estándar de consumo; 'Desarrollador' es la BIOS del kit de desarrollo, que aplica comprobaciones de disco menos estrictas y puede arrancar imágenes que la BIOS comercial rechaza. Las dos están integradas en el núcleo, así que no hace falta ningún archivo. Los archivos ROM de BIOS de CD del directorio system tienen preferencia sobre las imágenes integradas, y esta selección decide qué archivo se usa cuando hay de ambos tipos. Solo tiene efecto cuando 'Modo de Arranque de CD' es 'BIOS Real' o 'Automático' -- el arranque HLE nunca ejecuta una BIOS de CD."
 
 msgctxt "#30112"
 msgid "Retail"
-msgstr ""
+msgstr "Comercial"
 
 msgctxt "#30113"
 msgid "Developer"
-msgstr ""
+msgstr "Desarrollador"
 
 msgctxt "#30114"
 msgid "How Jaguar CD discs boot. This OVERRIDES the 'BIOS (Cartridges)' setting for CD content. 'HLE' emulates the CD BIOS services directly and runs with the console boot ROM off -- fastest and the most broadly compatible. 'Real BIOS' runs an actual CD BIOS and forces the boot ROM on: more faithful, still experimental. It prefers a CD BIOS ROM file from the system directory (searched under several common names, and in Atari - Jaguar / Atari - Jaguar CD / jaguar / jaguarcd sub-folders) and otherwise uses the embedded image chosen by 'CD BIOS Type', so no files are required. 'Auto' is currently identical to 'Real BIOS'. If a real-BIOS mode is chosen but no CD BIOS can be staged at all, the core falls back to HLE rather than failing."
-msgstr ""
+msgstr "Cómo arrancan los discos de Jaguar CD. Esto ANULA el ajuste 'BIOS (Cartuchos)' para el contenido en CD. 'HLE' emula directamente los servicios de la BIOS de CD y funciona con la ROM de arranque de la consola desactivada -- lo más rápido y lo más compatible. 'BIOS Real' ejecuta una BIOS de CD real y fuerza la ROM de arranque: más fiel, aún experimental. Da preferencia a un archivo ROM de BIOS de CD del directorio system (busca varios nombres habituales y en las subcarpetas Atari - Jaguar / Atari - Jaguar CD / jaguar / jaguarcd) y, si no, usa la imagen integrada elegida en 'Tipo de BIOS de CD', así que no hace falta ningún archivo. 'Automático' es actualmente idéntico a 'BIOS Real'. Si se elige un modo de BIOS real pero no se puede preparar ninguna BIOS de CD, el núcleo recurre a HLE en lugar de fallar."
 
 msgctxt "#30115"
 msgid "HLE (Recommended)"
-msgstr ""
+msgstr "HLE (Recomendado)"
 
 msgctxt "#30116"
 msgid "Auto (Real BIOS)"
-msgstr ""
+msgstr "Automático (BIOS Real)"
 
 msgctxt "#30117"
 msgid "Real BIOS (Included, Experimental)"
-msgstr ""
+msgstr "BIOS Real (Incluida, Experimental)"
 
 msgctxt "#30118"
 msgid "Data-transfer rate for Jaguar CD reads in HLE boot mode. '2x' matches the real drive (300 KB/s) and is hardware-accurate. Higher speeds shorten load times but may break timing-sensitive titles (some games rely on the drive rate for code overlays, music cues, and load handshakes); 'Instant' completes each read in one tick and is the most likely to cause hangs. BIOS boot mode always uses the accurate rate. Applied per-read: a transfer already in flight keeps the speed it started with."
-msgstr ""
+msgstr "Velocidad de transferencia de datos de las lecturas de la Jaguar CD en el modo de arranque HLE. '2x' coincide con la unidad real (300 KB/s) y es fiel al hardware. Las velocidades más altas acortan los tiempos de carga, pero pueden hacer fallar los títulos sensibles a la temporización (algunos juegos dependen de la velocidad de la unidad para superposiciones de código, entradas de música y negociaciones de carga); 'Instantáneo' completa cada lectura en un tick y es el que más probablemente cause cuelgues. El modo de arranque con BIOS siempre usa la velocidad precisa. Se aplica por lectura: una transferencia ya en curso mantiene la velocidad con la que empezó."
 
 msgctxt "#30119"
 msgid "1x (150 KB/s)"
-msgstr ""
+msgstr "1x (150 KB/s)"
 
 msgctxt "#30120"
 msgid "2x (Accurate)"
-msgstr ""
+msgstr "2x (Preciso)"
 
 msgctxt "#30121"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30122"
 msgid "8x"
-msgstr ""
+msgstr "8x"
 
 msgctxt "#30123"
 msgid "Instant"
-msgstr ""
+msgstr "Instantáneo"
 
 msgctxt "#30125"
 msgid "Network Link"
-msgstr ""
+msgstr "Enlace de Red"
 
 msgctxt "#30126"
 msgid "JagLink / CatBox serial link emulation for networked games."
-msgstr ""
+msgstr "Emulación del enlace serie JagLink / CatBox para juegos en red."
 
 msgctxt "#30127"
 msgid "How this console's serial port reaches another player. 'Automatic' uses your frontend's netplay session when one is running -- nothing to configure, no addresses to type -- and otherwise stays idle. 'TCP Host'/'TCP Client' link two emulators directly without netplay; the client picks a host below, and hosts on your LAN are found automatically. 'Loopback' echoes back to this console for testing link-detect menus with no partner."
-msgstr ""
+msgstr "Cómo llega el puerto serie de esta consola a otro jugador. 'Automático' usa la sesión de netplay del frontend cuando hay una en marcha -- sin nada que configurar ni direcciones que escribir -- y, si no, permanece inactivo. 'Host TCP'/'Cliente TCP' conectan dos emuladores directamente sin netplay; el cliente elige un host más abajo, y los hosts de la LAN se detectan automáticamente. 'Loopback' devuelve el eco a esta consola para probar los menús de detección de enlace sin compañero."
 
 msgctxt "#30128"
 msgid "Automatic (use netplay when available)"
-msgstr ""
+msgstr "Automático (usar netplay cuando esté disponible)"
 
 msgctxt "#30129"
 msgid "Off"
-msgstr ""
+msgstr "Apagado"
 
 msgctxt "#30130"
 msgid "Loopback (echo to self)"
-msgstr ""
+msgstr "Loopback (eco a sí mismo)"
 
 msgctxt "#30131"
 msgid "TCP Host (listen)"
-msgstr ""
+msgstr "Host TCP (escuchar)"
 
 msgctxt "#30132"
 msgid "TCP Client (connect)"
-msgstr ""
+msgstr "Cliente TCP (conectar)"
 
 msgctxt "#30133"
 msgid "Network Link Device"
-msgstr ""
+msgstr "Dispositivo del Enlace de Red"
 
 msgctxt "#30134"
 msgid "What is plugged into the serial port. 'JagLink / CatBox' is the raw cable used by BattleSphere, AirCars and Doom. 'Voice Modem' emulates the Jaguar Voice Modem for Ultra Vortek's phone-line versus mode: type 911 on the numpad at the title screen, then one player dials (any number) and the other answers -- the 'call' is carried over the Network Link transport selected above."
-msgstr ""
+msgstr "Qué hay conectado al puerto serie. 'JagLink / CatBox' es el cable directo que usan BattleSphere, AirCars y Doom. 'Módem de Voz' emula el Jaguar Voice Modem para el modo versus por línea telefónica de Ultra Vortek: introducir 911 en el teclado numérico en la pantalla de título; después, un jugador marca (cualquier número) y el otro contesta -- la 'llamada' viaja por el transporte de Enlace de Red seleccionado arriba."
 
 msgctxt "#30135"
 msgid "JagLink / CatBox (raw cable)"
-msgstr ""
+msgstr "JagLink / CatBox (cable directo)"
 
 msgctxt "#30136"
 msgid "Voice Modem (Ultra Vortek)"
-msgstr ""
+msgstr "Módem de Voz (Ultra Vortek)"
 
 msgctxt "#30137"
 msgid "Which host to connect to. Hosts running on your LAN appear here automatically within a couple of seconds. 'From file' reads <system>/vj_netlink.txt: one line, the address only, no port -- for example '192.168.1.42' or 'myhost.local'. The port comes from 'Network Link Port'. The VJ_NETLINK_HOST environment variable overrides this option."
-msgstr ""
+msgstr "Host al que conectarse. Los hosts que funcionan en la LAN aparecen aquí automáticamente en un par de segundos. 'Desde archivo' lee <system>/vj_netlink.txt: una línea, solo la dirección, sin puerto -- por ejemplo '192.168.1.42' o 'myhost.local'. El puerto se toma de 'Puerto de Enlace de Red'. La variable de entorno VJ_NETLINK_HOST anula esta opción."
 
 msgctxt "#30138"
 msgid "127.0.0.1 (localhost)"
-msgstr ""
+msgstr "127.0.0.1 (localhost)"
 
 msgctxt "#30139"
 msgid "jaghub.local (host machine named 'jaghub' on the LAN)"
-msgstr ""
+msgstr "jaghub.local (equipo host llamado 'jaghub' en la LAN)"
 
 msgctxt "#30140"
 msgid "From file (vj_netlink.txt in system dir)"
-msgstr ""
+msgstr "Desde archivo (vj_netlink.txt en el directorio system)"
 
 msgctxt "#30141"
 msgid "TCP port for the network link (both sides must match). Overridable with the VJ_NETLINK_PORT environment variable."
-msgstr ""
+msgstr "Puerto TCP del enlace de red (debe coincidir en ambos lados). Se puede anular con la variable de entorno VJ_NETLINK_PORT."
 
 msgctxt "#30142"
 msgid "Briefly holds each frame until the link partner's reply arrives, so network latency doesn't round every link exchange up to whole video frames. The wait adapts automatically to the measured connection (a few ms on localhost, more on Wi-Fi) and is capped so audio/video pacing survives. Disable only for troubleshooting or benchmarking."
-msgstr ""
+msgstr "Retiene brevemente cada fotograma hasta que llega la respuesta del compañero de enlace, para que la latencia de red no redondee cada intercambio a fotogramas de vídeo completos. La espera se adapta automáticamente a la conexión medida (unos pocos ms en localhost, más en Wi-Fi) y tiene un límite para que no se pierda el ritmo de audio/vídeo. Desactivar solo para solucionar problemas o hacer pruebas de rendimiento."
 
 msgctxt "#30143"
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 msgctxt "#30144"
 msgid "Controller handling shared by both ports."
-msgstr ""
+msgstr "Gestión de los mandos compartida por ambos puertos."
 
 msgctxt "#30145"
 msgid ""
 "Enabling this option will let you rebind controllers from the core options, removing the 'Controls' menu limitation that makes Numpad 7, 8, 9, * and # impossible to remap.\n"
 "NOTE: the 'Controls' menu can still conflict with the core options remapping, if you're using a remap file it is recommended to delete/reset it."
 msgstr ""
+"Activar esta opción permite reasignar los mandos desde las opciones del núcleo, eliminando la limitación del menú 'Controles' que impide reasignar el Teclado Numérico 7, 8, 9, * y #.\n"
+"NOTA: el menú 'Controles' aún puede entrar en conflicto con la reasignación desde las opciones del núcleo; si se usa un archivo de reasignación, se recomienda eliminarlo/restablecerlo."
 
 msgctxt "#30146"
 msgid "Rotary Sensitivity"
-msgstr ""
+msgstr "Sensibilidad del Rotatorio"
 
 msgctxt "#30147"
 msgid "Scales spinner movement before it is converted to quadrature pulses. The emulated encoder can only emit one pulse per controller poll of its row, so raising this past what the game's poll rate can carry adds lag rather than speed."
-msgstr ""
+msgstr "Escala el movimiento del spinner antes de convertirlo en pulsos de cuadratura. El codificador emulado solo puede emitir un pulso por cada lectura del mando de su fila, así que subir este valor por encima de lo que admite la frecuencia de lectura del juego añade retardo en lugar de velocidad."
 
 msgctxt "#30148"
 msgid "25%"
-msgstr ""
+msgstr "25%"
 
 msgctxt "#30149"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 msgctxt "#30150"
 msgid "75%"
-msgstr ""
+msgstr "75%"
 
 msgctxt "#30151"
 msgid "100%"
@@ -405,963 +407,963 @@ msgstr "100%"
 
 msgctxt "#30152"
 msgid "150%"
-msgstr ""
+msgstr "150%"
 
 msgctxt "#30153"
 msgid "200%"
-msgstr ""
+msgstr "200%"
 
 msgctxt "#30154"
 msgid "300%"
-msgstr ""
+msgstr "300%"
 
 msgctxt "#30155"
 msgid "400%"
-msgstr ""
+msgstr "400%"
 
 msgctxt "#30156"
 msgid "Rotary Reports Controller Type"
-msgstr ""
+msgstr "El Rotatorio Informa del Tipo de Mando"
 
 msgctxt "#30157"
 msgid "Whether an emulated rotary identifies itself to software as a rotary (diode D23 fitted). Most rotary controllers ever built shipped without the diode and identify as a standard joypad, which is the default here. Tempest 2000 does not read this -- it uses its own CONTROLLER TYPE menu instead."
-msgstr ""
+msgstr "Indica si un rotatorio emulado se identifica ante el software como rotatorio (con el diodo D23 montado). La mayoría de los mandos rotatorios fabricados se vendieron sin el diodo y se identifican como un mando estándar, que es el valor por defecto aquí. Tempest 2000 no lo lee -- usa su propio menú CONTROLLER TYPE."
 
 msgctxt "#30158"
 msgid "Standard Joypad (no diode -- as most real units)"
-msgstr ""
+msgstr "Mando Estándar (sin diodo -- como la mayoría de unidades reales)"
 
 msgctxt "#30159"
 msgid "Tempest Rotary (diode fitted)"
-msgstr ""
+msgstr "Rotatorio Tempest (con diodo)"
 
 msgctxt "#30160"
 msgid "Rotary Dead Zone"
-msgstr ""
+msgstr "Zona Muerta del Rotatorio"
 
 msgctxt "#30161"
 msgid "Discards spinner movement at or below this many host units per poll. A noise gate for a jittery source; movement above the threshold passes at full size."
-msgstr ""
+msgstr "Descarta el movimiento del spinner igual o inferior a estas unidades del host por lectura. Una puerta de ruido para una fuente inestable; el movimiento por encima del umbral pasa a tamaño completo."
 
 msgctxt "#30162"
 msgid "1 unit"
-msgstr ""
+msgstr "1 unidad"
 
 msgctxt "#30163"
 msgid "2 units"
-msgstr ""
+msgstr "2 unidades"
 
 msgctxt "#30164"
 msgid "3 units"
-msgstr ""
+msgstr "3 unidades"
 
 msgctxt "#30165"
 msgid "4 units"
-msgstr ""
+msgstr "4 unidades"
 
 msgctxt "#30166"
 msgid "6 units"
-msgstr ""
+msgstr "6 unidades"
 
 msgctxt "#30167"
 msgid "8 units"
-msgstr ""
+msgstr "8 unidades"
 
 msgctxt "#30168"
 msgid "Rotary Offset"
-msgstr ""
+msgstr "Desplazamiento del Rotatorio"
 
 msgctxt "#30169"
 msgid "Subtracts a constant from every spinner sample. Cancels a source that reports a small non-zero movement while at rest, which would otherwise spin the knob forever with the controls untouched. Applied in host orientation, before the wheel's direction convention."
-msgstr ""
+msgstr "Resta una constante a cada muestra del spinner. Compensa una fuente que informa de un pequeño movimiento distinto de cero en reposo, que de otro modo haría girar el mando sin parar sin tocar los controles. Se aplica en la orientación del host, antes de la convención de sentido de la rueda."
 
 msgctxt "#30170"
 msgid "-4"
-msgstr ""
+msgstr "-4"
 
 msgctxt "#30171"
 msgid "-3"
-msgstr ""
+msgstr "-3"
 
 msgctxt "#30172"
 msgid "-2"
-msgstr ""
+msgstr "-2"
 
 msgctxt "#30173"
 msgid "-1"
-msgstr ""
+msgstr "-1"
 
 msgctxt "#30174"
 msgid "+1"
-msgstr ""
+msgstr "+1"
 
 msgctxt "#30175"
 msgid "+2"
-msgstr ""
+msgstr "+2"
 
 msgctxt "#30176"
 msgid "+3"
-msgstr ""
+msgstr "+3"
 
 msgctxt "#30177"
 msgid "+4"
-msgstr ""
+msgstr "+4"
 
 msgctxt "#30178"
 msgid "Rotary Response Curve"
-msgstr ""
+msgstr "Curva de Respuesta del Rotatorio"
 
 msgctxt "#30179"
 msgid "Response exponent for the spinner, giving finer control at low speed. The curve is anchored at 64 units per poll: below that an exponent above 1.00 attenuates, at and above it movement passes through unchanged. A higher exponent therefore makes the spinner SLOWER overall -- raise Rotary Sensitivity to get the top speed back."
-msgstr ""
+msgstr "Exponente de respuesta del spinner, que da un control más fino a baja velocidad. La curva está anclada en 64 unidades por lectura: por debajo, un exponente superior a 1.00 atenúa; a partir de ahí, el movimiento pasa sin cambios. Por tanto, un exponente más alto hace el spinner más LENTO en general -- subir la Sensibilidad del Rotatorio para recuperar la velocidad máxima."
 
 msgctxt "#30180"
 msgid "Linear (1.00)"
-msgstr ""
+msgstr "Lineal (1.00)"
 
 msgctxt "#30181"
 msgid "1.25"
-msgstr ""
+msgstr "1.25"
 
 msgctxt "#30182"
 msgid "1.50"
-msgstr ""
+msgstr "1.50"
 
 msgctxt "#30183"
 msgid "1.75"
-msgstr ""
+msgstr "1.75"
 
 msgctxt "#30184"
 msgid "2.00"
-msgstr ""
+msgstr "2.00"
 
 msgctxt "#30185"
 msgid "2.50"
-msgstr ""
+msgstr "2.50"
 
 msgctxt "#30186"
 msgid "3.00"
-msgstr ""
+msgstr "3.00"
 
 msgctxt "#30187"
 msgid "Analog Controller Dead Zone (X)"
-msgstr ""
+msgstr "Zona Muerta del Mando Analógico (X)"
 
 msgctxt "#30188"
 msgid "Stick positions within this many ADC counts of centre (127 = full deflection) read as exactly centred. The rest of the travel is rescaled so the response is smooth at the edge and full deflection still reads full scale."
-msgstr ""
+msgstr "Las posiciones del stick a menos de estas cuentas ADC del centro (127 = desviación completa) se leen como exactamente centradas. El resto del recorrido se reescala para que la respuesta sea suave en el borde y la desviación completa siga leyéndose a escala completa."
 
 msgctxt "#30189"
 msgid "4 counts (~3%)"
-msgstr ""
+msgstr "4 cuentas (~3%)"
 
 msgctxt "#30190"
 msgid "8 counts (~6%)"
-msgstr ""
+msgstr "8 cuentas (~6%)"
 
 msgctxt "#30191"
 msgid "12 counts (~9%)"
-msgstr ""
+msgstr "12 cuentas (~9%)"
 
 msgctxt "#30192"
 msgid "16 counts (~13%)"
-msgstr ""
+msgstr "16 cuentas (~13%)"
 
 msgctxt "#30193"
 msgid "24 counts (~19%)"
-msgstr ""
+msgstr "24 cuentas (~19%)"
 
 msgctxt "#30194"
 msgid "32 counts (~25%)"
-msgstr ""
+msgstr "32 cuentas (~25%)"
 
 msgctxt "#30195"
 msgid "Analog Controller Dead Zone (Y)"
-msgstr ""
+msgstr "Zona Muerta del Mando Analógico (Y)"
 
 msgctxt "#30196"
 msgid "As Analog Controller Dead Zone (X), for the Y axis (pitch, or accelerator/brake on the driving controller)."
-msgstr ""
+msgstr "Como Zona Muerta del Mando Analógico (X), para el eje Y (cabeceo, o acelerador/freno en el mando de conducción)."
 
 msgctxt "#30197"
 msgid "Analog Controller Offset (X)"
-msgstr ""
+msgstr "Desplazamiento del Mando Analógico (X)"
 
 msgctxt "#30198"
 msgid "Subtracts a constant (in ADC counts) from every X sample, in host orientation before any device convention. Cancels a stick that rests off-centre; a centred stick is moved by it, which is the point."
-msgstr ""
+msgstr "Resta una constante (en cuentas ADC) a cada muestra X, en la orientación del host antes de cualquier convención del dispositivo. Compensa un stick que reposa descentrado; un stick centrado se desplaza con ello, que es precisamente el objetivo."
 
 msgctxt "#30199"
 msgid "-16"
-msgstr ""
+msgstr "-16"
 
 msgctxt "#30200"
 msgid "-8"
-msgstr ""
+msgstr "-8"
 
 msgctxt "#30201"
 msgid "+8"
-msgstr ""
+msgstr "+8"
 
 msgctxt "#30202"
 msgid "+16"
-msgstr ""
+msgstr "+16"
 
 msgctxt "#30203"
 msgid "Analog Controller Offset (Y)"
-msgstr ""
+msgstr "Desplazamiento del Mando Analógico (Y)"
 
 msgctxt "#30204"
 msgid "As Analog Controller Offset (X), for the Y axis."
-msgstr ""
+msgstr "Como Desplazamiento del Mando Analógico (X), para el eje Y."
 
 msgctxt "#30205"
 msgid "Analog Controller Response Curve (X)"
-msgstr ""
+msgstr "Curva de Respuesta del Mando Analógico (X)"
 
 msgctxt "#30206"
 msgid "Response exponent for the X axis, anchored at full deflection: an exponent above 1.00 gives finer control near centre while full deflection still reads full scale. Unlike the mouse/rotary curves this costs no top speed, so there is no paired sensitivity control."
-msgstr ""
+msgstr "Exponente de respuesta del eje X, anclado en la desviación completa: un exponente superior a 1.00 da un control más fino cerca del centro, mientras que la desviación completa sigue leyéndose a escala completa. A diferencia de las curvas del ratón/rotatorio, no reduce la velocidad máxima, así que no hay un control de sensibilidad asociado."
 
 msgctxt "#30207"
 msgid "Analog Controller Response Curve (Y)"
-msgstr ""
+msgstr "Curva de Respuesta del Mando Analógico (Y)"
 
 msgctxt "#30208"
 msgid "As Analog Controller Response Curve (X), for the Y axis."
-msgstr ""
+msgstr "Como Curva de Respuesta del Mando Analógico (X), para el eje Y."
 
 msgctxt "#30209"
 msgid "Input Port 1"
-msgstr ""
+msgstr "Puerto de Entrada 1"
 
 msgctxt "#30210"
 msgid "Change input mappings for port 1."
-msgstr ""
+msgstr "Cambia las asignaciones de entrada del puerto 1."
 
 msgctxt "#30211"
 msgid "Port 1 > Controller Type"
-msgstr ""
+msgstr "Puerto 1 > Tipo de Mando"
 
 msgctxt "#30212"
 msgid "Which peripheral is plugged into controller port 1. 'Rotary (Tempest)' is the Tempest spinner: it removes Up and Down and reports wheel rotation on Left/Right instead, and is driven by relative mouse X. Its buttons (A, B, C, Option, Pause and the keypad) stay on the RetroPad, which is what a real rotary has. 'Light Gun' is the port-1 light gun: the Jaguar wires its LP pin to port 1 only, so it is not offered on port 2. Aim with whatever your frontend maps to the light gun (mouse or Wiimote); the trigger reports as the Jaguar's B button, which is what Balloons reads, and Aux A / Aux B / Start / Select reach A / C / Option / Pause. Aiming off-screen stops the aim updating, exactly as a real gun stops seeing the beam. 'Analog Joystick' and 'Driving Controller' are Atari's bank-switching analog device (one protocol, two skins) -- NO RELEASED TITLE reads it, so these exist for homebrew. Driven by the left analog stick (the driving skin also takes the L2/R2 triggers as brake/accelerator); the port stays a RetroPad until the stick actually moves, so a game that probes controller types at boot only sees the analog device if the stick is deflected first. There is no per-title default for any of these and there never will be -- selecting a rotary removes Up and Down and a gun repurposes B, so either would break the controls of anyone using a pad. Tempest 2000 hides its rotary support behind an unlock -- from SELECT GAME TYPE TO PLAY press Option on controller 1, then press Pause on BOTH controllers at once to reveal CONTROLLER TYPE. The unlock is saved to the game's EEPROM, so it is only needed once."
-msgstr ""
+msgstr "Periférico conectado al puerto de mando 1. 'Rotatorio (Tempest)' es el spinner de Tempest: elimina Arriba y Abajo, informa del giro de la rueda en Izquierda/Derecha y se controla con el eje X relativo del ratón. Sus botones (A, B, C, Option, Pause y el teclado numérico) siguen en el RetroPad, como en un rotatorio real. 'Pistola de Luz' es la pistola de luz del puerto 1: la Jaguar conecta su pin LP solo al puerto 1, por lo que no se ofrece en el puerto 2. Se apunta con lo que el frontend asigne a la pistola de luz (ratón o Wiimote); el gatillo se comunica como el botón B de la Jaguar, que es el que lee Balloons, y Aux A / Aux B / Start / Select corresponden a A / C / Option / Pause. Apuntar fuera de la pantalla detiene la actualización de la puntería, igual que una pistola real deja de ver el haz. 'Joystick Analógico' y 'Mando de Conducción' son el dispositivo analógico con conmutación de bancos de Atari (un protocolo, dos carcasas) -- NINGÚN TÍTULO PUBLICADO LO LEE, así que existen para homebrew. Se controlan con el stick analógico izquierdo (la versión de conducción también usa los gatillos L2/R2 como freno/acelerador); el puerto sigue siendo un RetroPad hasta que el stick se mueve de verdad, así que un juego que detecta los tipos de mando al arrancar solo ve el dispositivo analógico si antes se ha desviado el stick. No hay ningún valor por defecto por título para ninguno de ellos ni lo habrá nunca -- seleccionar un rotatorio elimina Arriba y Abajo y una pistola reutiliza B, así que cualquiera de los dos estropearía los controles de quien use un mando. Tempest 2000 oculta su compatibilidad con el rotatorio tras un desbloqueo -- desde SELECT GAME TYPE TO PLAY, pulsar Option en el mando 1 y después pulsar Pause en AMBOS mandos a la vez para mostrar CONTROLLER TYPE. El desbloqueo se guarda en la EEPROM del juego, así que solo hace falta una vez."
 
 msgctxt "#30213"
 msgid "Auto (per-title default)"
-msgstr ""
+msgstr "Automático (por defecto según el título)"
 
 msgctxt "#30214"
 msgid "Standard Joypad"
-msgstr ""
+msgstr "Mando Estándar"
 
 msgctxt "#30215"
 msgid "Rotary (Tempest)"
-msgstr ""
+msgstr "Rotatorio (Tempest)"
 
 msgctxt "#30216"
 msgid "Light Gun"
-msgstr ""
+msgstr "Pistola de Luz"
 
 msgctxt "#30217"
 msgid "Analog Joystick (bank-switching)"
-msgstr ""
+msgstr "Joystick Analógico (conmutación de bancos)"
 
 msgctxt "#30218"
 msgid "Driving Controller (bank-switching)"
-msgstr ""
+msgstr "Mando de Conducción (conmutación de bancos)"
 
 msgctxt "#30219"
 msgid "Map Jaguar numpad 0-9, * and # to keyboard keys. 'Number Row Keys' will use 1234567890-= keys, 'Keypad Keys' will use 0123456789/* keypad keys."
-msgstr ""
+msgstr "Asigna el teclado numérico 0-9, * y # de la Jaguar a teclas del teclado. 'Teclas de la Fila Numérica' usa las teclas 1234567890-= y 'Teclas del Teclado Numérico' usa las teclas 0123456789/* del teclado numérico."
 
 msgctxt "#30220"
 msgid "Number Row Keys"
-msgstr ""
+msgstr "Teclas de la Fila Numérica"
 
 msgctxt "#30221"
 msgid "Keypad Keys"
-msgstr ""
+msgstr "Teclas del Teclado Numérico"
 
 msgctxt "#30222"
 msgid "Up"
-msgstr ""
+msgstr "Arriba"
 
 msgctxt "#30223"
 msgid "Down"
-msgstr ""
+msgstr "Abajo"
 
 msgctxt "#30224"
 msgid "Left"
-msgstr ""
+msgstr "Izquierda"
 
 msgctxt "#30225"
 msgid "Right"
-msgstr ""
+msgstr "Derecha"
 
 msgctxt "#30226"
 msgid "A"
-msgstr ""
+msgstr "A"
 
 msgctxt "#30227"
 msgid "B"
-msgstr ""
+msgstr "B"
 
 msgctxt "#30228"
 msgid "C"
-msgstr ""
+msgstr "C"
 
 msgctxt "#30229"
 msgid "Pause"
-msgstr ""
+msgstr "Pause"
 
 msgctxt "#30230"
 msgid "Option"
-msgstr ""
+msgstr "Option"
 
 msgctxt "#30231"
 msgid "Numpad 0"
-msgstr ""
+msgstr "Teclado Numérico 0"
 
 msgctxt "#30232"
 msgid "Numpad 1"
-msgstr ""
+msgstr "Teclado Numérico 1"
 
 msgctxt "#30233"
 msgid "Numpad 2"
-msgstr ""
+msgstr "Teclado Numérico 2"
 
 msgctxt "#30234"
 msgid "Numpad 3"
-msgstr ""
+msgstr "Teclado Numérico 3"
 
 msgctxt "#30235"
 msgid "Numpad 4"
-msgstr ""
+msgstr "Teclado Numérico 4"
 
 msgctxt "#30236"
 msgid "Numpad 5"
-msgstr ""
+msgstr "Teclado Numérico 5"
 
 msgctxt "#30237"
 msgid "Numpad 6"
-msgstr ""
+msgstr "Teclado Numérico 6"
 
 msgctxt "#30238"
 msgid "Numpad 7"
-msgstr ""
+msgstr "Teclado Numérico 7"
 
 msgctxt "#30239"
 msgid "Numpad 8"
-msgstr ""
+msgstr "Teclado Numérico 8"
 
 msgctxt "#30240"
 msgid "Numpad 9"
-msgstr ""
+msgstr "Teclado Numérico 9"
 
 msgctxt "#30241"
 msgid "Numpad *"
-msgstr ""
+msgstr "Teclado Numérico *"
 
 msgctxt "#30242"
 msgid "Numpad #"
-msgstr ""
+msgstr "Teclado Numérico #"
 
 msgctxt "#30243"
 msgid "Input Port 2"
-msgstr ""
+msgstr "Puerto de Entrada 2"
 
 msgctxt "#30244"
 msgid "Change input mappings for port 2."
-msgstr ""
+msgstr "Cambia las asignaciones de entrada del puerto 2."
 
 msgctxt "#30245"
 msgid "Port 2 > Controller Type"
-msgstr ""
+msgstr "Puerto 2 > Tipo de Mando"
 
 msgctxt "#30246"
 msgid "Which peripheral is plugged into controller port 2. 'Atari ST / PS2 Mouse' is the wiring used by the AtariAge and Brewing Academy ST adapters and by PS/2 mouse adapters. 'Amiga Mouse (ST adapter)' is an Amiga mouse plugged into an ST-wired adapter -- this is what an in-game 'Atari / Amiga' selector normally chooses between. 'Amiga Mouse (Amiga adapter)' is the rarer dedicated adapter. A mouse asserts its state in every row scan, exactly as the real row-blind adapter does, so the port-2 RetroPad is disconnected while one is selected. 'Rotary (Tempest)' is the Tempest spinner: it removes Up and Down and reports wheel rotation on Left/Right instead, and is driven by relative mouse X. Its buttons stay on the RetroPad. Tempest 2000 hides its rotary support behind an unlock -- from SELECT GAME TYPE TO PLAY press Option on controller 1, then press Pause on BOTH controllers at once to reveal CONTROLLER TYPE. The unlock is saved to the game's EEPROM, so it is only needed once. 'Analog Joystick' and 'Driving Controller' are Atari's bank-switching analog device (one protocol, two skins) -- NO RELEASED TITLE reads it, so these exist for homebrew. Driven by the left analog stick (the driving skin also takes the L2/R2 triggers as brake/accelerator); the port stays a RetroPad until the stick actually moves, so a game that probes controller types at boot only sees the analog device if the stick is deflected first."
-msgstr ""
+msgstr "Periférico conectado al puerto de mando 2. 'Ratón Atari ST / PS2' es el cableado que usan los adaptadores ST de AtariAge y Brewing Academy y los adaptadores de ratón PS/2. 'Ratón Amiga (adaptador ST)' es un ratón Amiga conectado a un adaptador con cableado ST -- es lo que normalmente elige un selector 'Atari / Amiga' dentro del juego. 'Ratón Amiga (adaptador Amiga)' es el adaptador dedicado, menos común. Un ratón comunica su estado en cada escaneo de fila, igual que el adaptador real que no distingue filas, así que el RetroPad del puerto 2 se desconecta mientras hay uno seleccionado. 'Rotatorio (Tempest)' es el spinner de Tempest: elimina Arriba y Abajo, informa del giro de la rueda en Izquierda/Derecha y se controla con el eje X relativo del ratón. Sus botones siguen en el RetroPad. Tempest 2000 oculta su compatibilidad con el rotatorio tras un desbloqueo -- desde SELECT GAME TYPE TO PLAY, pulsar Option en el mando 1 y después pulsar Pause en AMBOS mandos a la vez para mostrar CONTROLLER TYPE. El desbloqueo se guarda en la EEPROM del juego, así que solo hace falta una vez. 'Joystick Analógico' y 'Mando de Conducción' son el dispositivo analógico con conmutación de bancos de Atari (un protocolo, dos carcasas) -- NINGÚN TÍTULO PUBLICADO LO LEE, así que existen para homebrew. Se controlan con el stick analógico izquierdo (la versión de conducción también usa los gatillos L2/R2 como freno/acelerador); el puerto sigue siendo un RetroPad hasta que el stick se mueve de verdad, así que un juego que detecta los tipos de mando al arrancar solo ve el dispositivo analógico si antes se ha desviado el stick."
 
 msgctxt "#30247"
 msgid "Atari ST / PS2 Mouse"
-msgstr ""
+msgstr "Ratón Atari ST / PS2"
 
 msgctxt "#30248"
 msgid "Amiga Mouse (ST adapter)"
-msgstr ""
+msgstr "Ratón Amiga (adaptador ST)"
 
 msgctxt "#30249"
 msgid "Amiga Mouse (Amiga adapter)"
-msgstr ""
+msgstr "Ratón Amiga (adaptador Amiga)"
 
 msgctxt "#30250"
 msgid "Port 2 > Mouse Sensitivity"
-msgstr ""
+msgstr "Puerto 2 > Sensibilidad del Ratón"
 
 msgctxt "#30251"
 msgid "Scales mouse movement before it is converted to quadrature pulses. The emulated device can only emit one pulse per controller poll, so raising this past what the game's poll rate can carry adds lag rather than speed."
-msgstr ""
+msgstr "Escala el movimiento del ratón antes de convertirlo en pulsos de cuadratura. El dispositivo emulado solo puede emitir un pulso por cada lectura del mando, así que subir este valor por encima de lo que admite la frecuencia de lectura del juego añade retardo en lugar de velocidad."
 
 msgctxt "#30252"
 msgid "Port 2 > Mouse Dead Zone (X)"
-msgstr ""
+msgstr "Puerto 2 > Zona Muerta del Ratón (X)"
 
 msgctxt "#30253"
 msgid "Discards horizontal mouse movement at or below this many host units per poll. A noise gate for a jittery source (or an analog stick mapped to the mouse); a real mouse reports nothing at rest and needs none. Movement above the threshold passes at full size -- the dead zone drops samples, it does not shrink them."
-msgstr ""
+msgstr "Descarta el movimiento horizontal del ratón igual o inferior a estas unidades del host por lectura. Una puerta de ruido para una fuente inestable (o un stick analógico asignado al ratón); un ratón real no informa de nada en reposo y no la necesita. El movimiento por encima del umbral pasa a tamaño completo -- la zona muerta descarta muestras, no las reduce."
 
 msgctxt "#30254"
 msgid "Port 2 > Mouse Dead Zone (Y)"
-msgstr ""
+msgstr "Puerto 2 > Zona Muerta del Ratón (Y)"
 
 msgctxt "#30255"
 msgid "As Mouse Dead Zone (X), for vertical movement."
-msgstr ""
+msgstr "Como Zona Muerta del Ratón (X), para el movimiento vertical."
 
 msgctxt "#30256"
 msgid "Port 2 > Mouse Offset (X)"
-msgstr ""
+msgstr "Puerto 2 > Desplazamiento del Ratón (X)"
 
 msgctxt "#30257"
 msgid "Subtracts a constant from every horizontal sample. Cancels a source that reports a small non-zero movement while at rest -- typically an analog stick mapped to the mouse, which otherwise drifts forever. A real mouse reports exactly zero at rest and is unaffected."
-msgstr ""
+msgstr "Resta una constante a cada muestra horizontal. Compensa una fuente que informa de un pequeño movimiento distinto de cero en reposo -- normalmente un stick analógico asignado al ratón, que de otro modo se desplaza sin parar. Un ratón real informa de exactamente cero en reposo y no se ve afectado."
 
 msgctxt "#30258"
 msgid "Port 2 > Mouse Offset (Y)"
-msgstr ""
+msgstr "Puerto 2 > Desplazamiento del Ratón (Y)"
 
 msgctxt "#30259"
 msgid "As Mouse Offset (X), for vertical movement."
-msgstr ""
+msgstr "Como Desplazamiento del Ratón (X), para el movimiento vertical."
 
 msgctxt "#30260"
 msgid "Port 2 > Mouse Response Curve (X)"
-msgstr ""
+msgstr "Puerto 2 > Curva de Respuesta del Ratón (X)"
 
 msgctxt "#30261"
 msgid "Response exponent for horizontal movement, giving finer control at low speed. The curve is anchored at 64 units per poll: below that an exponent above 1.00 attenuates, at and above it movement passes through unchanged. Because ordinary movement is well below 64 units, a higher exponent makes the mouse SLOWER overall -- raise Mouse Sensitivity to get the top speed back. These are two different controls."
-msgstr ""
+msgstr "Exponente de respuesta del movimiento horizontal, que da un control más fino a baja velocidad. La curva está anclada en 64 unidades por lectura: por debajo, un exponente superior a 1.00 atenúa; a partir de ahí, el movimiento pasa sin cambios. Como el movimiento normal está muy por debajo de 64 unidades, un exponente más alto hace el ratón más LENTO en general -- subir la Sensibilidad del Ratón para recuperar la velocidad máxima. Son dos controles distintos."
 
 msgctxt "#30262"
 msgid "Port 2 > Mouse Response Curve (Y)"
-msgstr ""
+msgstr "Puerto 2 > Curva de Respuesta del Ratón (Y)"
 
 msgctxt "#30263"
 msgid "As Mouse Response Curve (X), for vertical movement."
-msgstr ""
+msgstr "Como Curva de Respuesta del Ratón (X), para el movimiento vertical."
 
 msgctxt "#30264"
 msgid "Diagnostics"
-msgstr ""
+msgstr "Diagnóstico"
 
 msgctxt "#30265"
 msgid "Logging and watchdog aids for troubleshooting and bug reports."
-msgstr ""
+msgstr "Ayudas de registro y watchdog para solucionar problemas e informar de errores."
 
 msgctxt "#30266"
 msgid "Lightweight runtime watchdog that logs GPU/DSP PC escape, GPU/DSP wedge, and video stall events to the RetroArch log. Helpful when filing bug reports about games that hang or go to a black screen mid-play. Verbose mode also dumps a state heartbeat every 10 seconds."
-msgstr ""
+msgstr "Watchdog ligero en tiempo de ejecución que registra en el log de RetroArch los eventos de escape del PC de GPU/DSP, bloqueo de GPU/DSP y parada del vídeo. Es útil al informar de errores de juegos que se cuelgan o se quedan en negro en mitad de la partida. El modo detallado también vuelca un latido del estado cada 10 segundos."
 
 msgctxt "#30267"
 msgid "Enabled (verbose / heartbeat)"
-msgstr ""
+msgstr "Activado (detallado / latido)"
 
 msgctxt "#30268"
 msgid "Records DSA command/response traffic and seek/FIFO transitions to a bounded ring buffer, dumped to the RetroArch log when the cd_seek_wedge watchdog fires (or on request by test harnesses). Diagnostic only -- intended for troubleshooting Jaguar CD boot/data-transfer bugs, not for normal play. Can also be forced on headlessly via the VJ_CD_TRACE=1 environment variable."
-msgstr ""
+msgstr "Registra el tráfico de comandos/respuestas DSA y las transiciones de búsqueda/FIFO en un búfer circular limitado, que se vuelca al log de RetroArch cuando salta el watchdog cd_seek_wedge (o a petición de los entornos de pruebas). Solo para diagnóstico -- pensado para solucionar errores de arranque/transferencia de datos de la Jaguar CD, no para jugar normalmente. También se puede forzar sin interfaz con la variable de entorno VJ_CD_TRACE=1."
 
 msgctxt "#30269"
 msgid "Texture Dump Mode"
-msgstr ""
+msgstr "Modo de Volcado de Texturas"
 
 msgctxt "#30270"
 msgid "Write every unique blitter source tile the title uses to <system dir>/vj_texdump/<cart CRC32>/ as a PNG preview plus a manifest row, for HD texture pack authoring (issue #369). Tiles are identified by a hash of their raw source bytes only -- the palette is advisory metadata, never identity. Takes effect immediately, no restart needed. Developer-facing: leave disabled for normal play."
-msgstr ""
+msgstr "Escribe cada tile de origen único del blitter que usa el título en <system dir>/vj_texdump/<cart CRC32>/ como vista previa PNG más una fila de manifiesto, para crear packs de texturas HD (issue #369). Los tiles se identifican solo por un hash de sus bytes de origen sin procesar -- la paleta son metadatos orientativos, nunca identidad. Surte efecto de inmediato, sin reiniciar. Orientado a desarrolladores: dejar desactivado para jugar normalmente."
 
 msgctxt "#30271"
 msgid "Texture Dump: 16bpp Preview"
-msgstr ""
+msgstr "Volcado de Texturas: Vista Previa de 16bpp"
 
 msgctxt "#30272"
 msgid "How 16-bit source tiles are rendered in their preview PNGs. The blitter cannot know whether 16-bit values are CRY or RGB16 -- that is display-time interpretation -- so this only changes the preview image, never the tile's hash. 'Both' writes a -cry and a -rgb PNG per tile."
-msgstr ""
+msgstr "Cómo se renderizan los tiles de origen de 16 bits en sus PNG de vista previa. El blitter no puede saber si los valores de 16 bits son CRY o RGB16 -- es una interpretación al mostrarlos --, así que esto solo cambia la imagen de vista previa, nunca el hash del tile. 'Ambos' escribe un PNG -cry y otro -rgb por tile."
 
 msgctxt "#30273"
 msgid "CRY"
-msgstr ""
+msgstr "CRY"
 
 msgctxt "#30274"
 msgid "RGB16"
-msgstr ""
+msgstr "RGB16"
 
 msgctxt "#30275"
 msgid "Both"
-msgstr ""
+msgstr "Ambos"
 
 msgctxt "#30276"
 msgid "Timing"
-msgstr ""
+msgstr "Temporización"
 
 msgctxt "#30277"
 msgid "Clock speed multipliers, then the experimental hardware-timing models."
-msgstr ""
+msgstr "Multiplicadores de velocidad de reloj y, después, los modelos experimentales de temporización del hardware."
 
 msgctxt "#30278"
 msgid "Run the 68000 at a multiple of its stock ~13.3 MHz. An enhancement, not an accuracy fix: it can smooth framerate-limited games (Doom, AvP, Checkered Flag) but may break titles that depend on stock CPU timing. Timers and bus costs stay at stock speed. If an overclocked game misbehaves, try enabling the timing models below. Report bugs only at 1x."
-msgstr ""
+msgstr "Ejecuta el 68000 a un múltiplo de sus ~13.3 MHz de serie. Es una mejora, no una corrección de precisión: puede suavizar los juegos limitados por la tasa de fotogramas (Doom, AvP, Checkered Flag), pero puede hacer fallar los títulos que dependen de la temporización de serie de la CPU. Los temporizadores y los costes de bus se mantienen a la velocidad de serie. Si un juego con overclock no funciona bien, probar a activar los modelos de temporización de abajo. Informar de errores solo a 1x."
 
 msgctxt "#30279"
 msgid "1x (stock)"
-msgstr ""
+msgstr "1x (de serie)"
 
 msgctxt "#30280"
 msgid "Run the GPU and DSP at a multiple of their stock ~26.6 MHz. An enhancement, not an accuracy fix: extra cycles can lift GPU-bound framerates. Audio pacing and timers stay at stock speed, so nothing pitch-shifts. May break titles that depend on stock RISC timing. If an overclocked game misbehaves, try enabling the timing models below. Report bugs only at 1x."
-msgstr ""
+msgstr "Ejecuta la GPU y el DSP a un múltiplo de sus ~26.6 MHz de serie. Es una mejora, no una corrección de precisión: los ciclos extra pueden aumentar la tasa de fotogramas limitada por la GPU. El ritmo del audio y los temporizadores se mantienen a la velocidad de serie, así que el tono no cambia. Puede hacer fallar los títulos que dependen de la temporización RISC de serie. Si un juego con overclock no funciona bien, probar a activar los modelos de temporización de abajo. Informar de errores solo a 1x."
 
 msgctxt "#30281"
 msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated."
-msgstr ""
+msgstr "Aplica a la GPU y al 68000 un tiempo de acceso a DRAM realista cuando salen de sus buses locales, lo que acerca al hardware real el ritmo de los juegos temporizados por hardware (tipo Doom). Cada procesador paga solo sus propios costes, así que se conserva la temporización relativa CPU/GPU. Todavía se está calibrando."
 
 msgctxt "#30282"
 msgid "Model the GPU's real instruction costs: the single external-memory gateway, the register score-board, and ALU interlocks. The emulated GPU otherwise finishes renders 2-4x faster than silicon, which makes loops paced on render completion (Doom's menus and demo, Hover Strike) run too fast. Still being calibrated."
-msgstr ""
+msgstr "Modela los costes reales de las instrucciones de la GPU: la única puerta de acceso a la memoria externa, el score-board de registros y los bloqueos de la ALU. De lo contrario, la GPU emulada termina los renderizados 2-4x más rápido que el silicio, lo que hace que los bucles sincronizados con el fin del renderizado (los menús y la demo de Doom, Hover Strike) vayan demasiado rápido. Todavía se está calibrando."
 
 msgctxt "#30284"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30285"
 msgid "---"
-msgstr ""
+msgstr "---"
 
 msgctxt "#30286"
 msgid "0.5x"
-msgstr ""
+msgstr "0.5x"
 
 msgctxt "#30287"
 msgid "1.5x"
-msgstr ""
+msgstr "1.5x"
 
 msgctxt "#30288"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 msgctxt "#30290"
 msgid "Widescreen (Stretch to 16:9)"
-msgstr ""
+msgstr "Pantalla Panorámica (Estirar a 16:9)"
 
 msgctxt "#30291"
 msgid "Report a 16:9 aspect ratio to the frontend instead of the Jaguar's native 4:3, for a cosmetic horizontal stretch -- the console has no wider display mode. Presentation only: the emulated framebuffer is identical either way. Off by default."
-msgstr ""
+msgstr "Informa al frontend de una relación de aspecto 16:9 en lugar de la 4:3 nativa de la Jaguar, para un estiramiento horizontal estético -- la consola no tiene ningún modo de pantalla más ancho. Solo afecta a la presentación: el framebuffer emulado es idéntico en ambos casos. Desactivado por defecto."
 
 msgctxt "#30292"
 msgid "Apply known-safe enhancement presets automatically for recognized games (e.g. internal resolution or true color where a title is verified to benefit). A preset only applies to options you left at their default value; anything you set yourself always wins. Disable for stock behaviour on every title."
-msgstr ""
+msgstr "Aplica automáticamente ajustes de mejora seguros y conocidos en los juegos reconocidos (p. ej., resolución interna o color verdadero cuando se ha comprobado que un título mejora). Un ajuste solo se aplica a las opciones que siguen en su valor por defecto; cualquier valor establecido manualmente siempre tiene prioridad. Desactivar para obtener el comportamiento de serie en todos los títulos."
 
 msgctxt "#30294"
 msgid "Present community texture-pack art in place of the title's own blitter tiles. Packs live in <system dir>/vj_texpacks/<cart CRC32>/, named by the same hashes Texture Dump Mode writes. Presentation only: the emulated machine, save states and netplay are bit-identical with or without a pack. Shown only when a pack directory exists for the loaded title."
-msgstr ""
+msgstr "Muestra los gráficos de packs de texturas de la comunidad en lugar de los tiles del blitter del propio título. Los packs están en <system dir>/vj_texpacks/<cart CRC32>/, con los mismos hashes que escribe el Modo de Volcado de Texturas. Solo afecta a la presentación: la máquina emulada, los guardados rápidos y el netplay son idénticos bit a bit con o sin pack. Solo se muestra si existe un directorio de pack para el título cargado."
 
 msgctxt "#30300"
 msgid "Real BIOS (Included)"
-msgstr ""
+msgstr "BIOS Real (Incluida)"
 
 msgctxt "#30301"
 msgid "Data-transfer rate for Jaguar CD reads in HLE boot mode. '2x' matches the real drive (300 KB/s) and is hardware-accurate. Higher speeds shorten load times but may break titles that pace code overlays, music cues or load handshakes off the drive rate; 'Instant' completes each read in one tick and is the most likely to hang. Real-BIOS boot always uses the accurate rate. Applied per read: a transfer already in flight keeps the speed it started with."
-msgstr ""
+msgstr "Velocidad de transferencia de datos de las lecturas de la Jaguar CD en el modo de arranque HLE. '2x' coincide con la unidad real (300 KB/s) y es fiel al hardware. Las velocidades más altas acortan los tiempos de carga, pero pueden hacer fallar los títulos que sincronizan superposiciones de código, entradas de música o negociaciones de carga con la velocidad de la unidad; 'Instantáneo' completa cada lectura en un tick y es el que más probablemente se cuelgue. El arranque con BIOS real siempre usa la velocidad precisa. Se aplica por lectura: una transferencia ya en curso mantiene la velocidad con la que empezó."
 
 msgctxt "#30302"
 msgid "How this console's serial port reaches another player. 'Automatic' uses your frontend's netplay session when one is running -- nothing to configure -- and otherwise stays idle. 'TCP Host'/'TCP Client' link two emulators directly without netplay; the client picks a host below, and LAN hosts are found automatically. 'Loopback' echoes back to this console, for testing link-detect menus with no partner."
-msgstr ""
+msgstr "Cómo llega el puerto serie de esta consola a otro jugador. 'Automático' usa la sesión de netplay del frontend cuando hay una en marcha -- sin nada que configurar -- y, si no, permanece inactivo. 'Host TCP'/'Cliente TCP' conectan dos emuladores directamente sin netplay; el cliente elige un host más abajo, y los hosts de la LAN se detectan automáticamente. 'Loopback' devuelve el eco a esta consola, para probar los menús de detección de enlace sin compañero."
 
 msgctxt "#30303"
 msgid "What is plugged into the serial port. 'JagLink / CatBox' is the raw cable used by BattleSphere, AirCars and Doom. 'Voice Modem' emulates the Jaguar Voice Modem for Ultra Vortek's phone-line versus mode: type 911 on the numpad at the title screen, then one player dials any number and the other answers -- the call rides the Network Link transport selected above."
-msgstr ""
+msgstr "Qué hay conectado al puerto serie. 'JagLink / CatBox' es el cable directo que usan BattleSphere, AirCars y Doom. 'Módem de Voz' emula el Jaguar Voice Modem para el modo versus por línea telefónica de Ultra Vortek: introducir 911 en el teclado numérico en la pantalla de título; después, un jugador marca cualquier número y el otro contesta -- la llamada viaja por el transporte de Enlace de Red seleccionado arriba."
 
 msgctxt "#30304"
 msgid "Network Link Wire Speed (Enhancement)"
-msgstr ""
+msgstr "Velocidad de Línea del Enlace de Red (Mejora)"
 
 msgctxt "#30305"
 msgid "Clocks the emulated serial port faster than real hardware, so a link game's lockstep exchange finishes inside one video frame instead of spilling into the next -- at authentic speed (Ultra Vortek's Voice Modem mode settles at 19200 baud, about 5.8 ms of wire time each way per frame) you do not see your own move until the round trip completes. A real Voice Modem or JagLink cable is exactly that slow, which is why this stays an opt-out enhancement rather than a fix. 'Auto' (the default) has the two consoles agree the speed-up between themselves at link-up: nothing to match by hand, and if the peer runs an older core, is not in Auto, or never answers, this side quietly stays at authentic timing instead of running ahead alone. Only takes effect over a direct Network Link (TCP host/client): frontend netplay has no channel for the two cores to negotiate over and always runs authentic timing. If a game starts dropping link data, turn this off."
-msgstr ""
+msgstr "Hace funcionar el puerto serie emulado más rápido que el hardware real, para que el intercambio sincronizado de un juego en red termine dentro de un fotograma de vídeo en lugar de pasar al siguiente -- a velocidad auténtica (el modo Voice Modem de Ultra Vortek se fija en 19200 baudios, unos 5.8 ms de tiempo de línea en cada sentido por fotograma) el propio movimiento no se ve hasta que se completa el viaje de ida y vuelta. Un Voice Modem o un cable JagLink reales son exactamente así de lentos, por eso esto es una mejora desactivable y no una corrección. 'Automático' (por defecto) hace que las dos consolas acuerden la aceleración entre sí al conectarse: no hay nada que ajustar a mano, y si el otro extremo usa un núcleo más antiguo, no está en Automático o nunca responde, este lado se mantiene discretamente en la temporización auténtica en lugar de adelantarse solo. Solo tiene efecto con un Enlace de Red directo (host/cliente TCP): el netplay del frontend no tiene un canal para que los dos núcleos negocien y siempre usa la temporización auténtica. Si un juego empieza a perder datos del enlace, desactivar esta opción."
 
 msgctxt "#30306"
 msgid "Off (authentic hardware timing)"
-msgstr ""
+msgstr "Apagado (temporización auténtica del hardware)"
 
 msgctxt "#30307"
 msgid "Auto (negotiated with peer)"
-msgstr ""
+msgstr "Automático (negociado con el otro extremo)"
 
 msgctxt "#30308"
 msgid "Voice Chat (Host-Side)"
-msgstr ""
+msgstr "Chat de Voz (Lado del Host)"
 
 msgctxt "#30309"
 msgid "Opt-in voice channel over the Network Link -- the Jaguar Voice Modem's real selling point of simultaneous voice and data. NOT emulation: voice never entered the Jaguar, which only issued audio-path control words. Capture uses the frontend microphone API where available. Off by default so mic capture never starts unasked. Works over TCP Host/Client and over RetroArch netplay when both sides enable the option (auto-negotiated; falls back to data-only if the peer never confirms)."
-msgstr ""
+msgstr "Canal de voz opcional sobre el Enlace de Red -- el verdadero atractivo del Jaguar Voice Modem: voz y datos simultáneos. NO es emulación: la voz nunca entraba en la Jaguar, que solo emitía palabras de control de la ruta de audio. La captura usa la API de micrófono del frontend cuando está disponible. Desactivado por defecto para que la captura del micrófono nunca empiece sin pedirlo. Funciona con Host/Cliente TCP y con el netplay de RetroArch cuando ambos lados activan la opción (negociación automática; si el otro extremo no lo confirma, se usan solo datos)."
 
 msgctxt "#30310"
 msgid "Voice Chat Transmit Gate"
-msgstr ""
+msgstr "Puerta de Transmisión del Chat de Voz"
 
 msgctxt "#30311"
 msgid "'Open mic' transmits whenever the mic energy exceeds the VAD threshold (works on every frontend including mobile). 'Push to talk' transmits only while the configured keyboard key is held (desktop-oriented -- no RetroPad button is free)."
-msgstr ""
+msgstr "'Micrófono abierto' transmite siempre que la energía del micrófono supera el umbral VAD (funciona en todos los frontends, incluidos los móviles). 'Pulsar para hablar' transmite solo mientras se mantiene pulsada la tecla configurada del teclado (orientado a escritorio -- no queda ningún botón libre en el RetroPad)."
 
 msgctxt "#30312"
 msgid "Open mic (VAD)"
-msgstr ""
+msgstr "Micrófono abierto (VAD)"
 
 msgctxt "#30313"
 msgid "Push to talk (keyboard)"
-msgstr ""
+msgstr "Pulsar para hablar (teclado)"
 
 msgctxt "#30314"
 msgid "Voice Chat Push-to-Talk Key"
-msgstr ""
+msgstr "Tecla de Pulsar para Hablar del Chat de Voz"
 
 msgctxt "#30315"
 msgid "Keyboard key that opens the mic in Push-to-talk mode. Keys already claimed by the Jaguar keypad mapping are omitted."
-msgstr ""
+msgstr "Tecla del teclado que abre el micrófono en el modo Pulsar para hablar. Se omiten las teclas ya ocupadas por la asignación del teclado numérico de la Jaguar."
 
 msgctxt "#30316"
 msgid "V"
-msgstr ""
+msgstr "V"
 
 msgctxt "#30317"
 msgid "Space"
-msgstr ""
+msgstr "Espacio"
 
 msgctxt "#30318"
 msgid "Tab"
-msgstr ""
+msgstr "Tab"
 
 msgctxt "#30319"
 msgid "Left Ctrl"
-msgstr ""
+msgstr "Ctrl Izquierdo"
 
 msgctxt "#30320"
 msgid "Backquote (`)"
-msgstr ""
+msgstr "Acento Grave (`)"
 
 msgctxt "#30321"
 msgid "Voice Chat Volume"
-msgstr ""
+msgstr "Volumen del Chat de Voz"
 
 msgctxt "#30322"
 msgid "Far-end (and optional local monitor) mix level into the game audio. Kept conservative by default so voice does not clip the DAC mix."
-msgstr ""
+msgstr "Nivel de mezcla del extremo remoto (y del monitor local opcional) en el audio del juego. Por defecto es conservador para que la voz no sature la mezcla del DAC."
 
 msgctxt "#30323"
 msgid "Voice Chat VAD Threshold"
-msgstr ""
+msgstr "Umbral VAD del Chat de Voz"
 
 msgctxt "#30324"
 msgid "Absolute-average energy gate for Open-mic mode. Raise if background noise keys the mic; lower if soft speech is cut off."
-msgstr ""
+msgstr "Puerta de energía por media absoluta para el modo Micrófono abierto. Subirlo si el ruido de fondo activa el micrófono; bajarlo si se corta el habla suave."
 
 msgctxt "#30325"
 msgid "Low (200)"
-msgstr ""
+msgstr "Bajo (200)"
 
 msgctxt "#30326"
 msgid "Medium (400)"
-msgstr ""
+msgstr "Medio (400)"
 
 msgctxt "#30327"
 msgid "High (800)"
-msgstr ""
+msgstr "Alto (800)"
 
 msgctxt "#30328"
 msgid "Very high (1600)"
-msgstr ""
+msgstr "Muy alto (1600)"
 
 msgctxt "#30329"
 msgid "Voice Chat Local Monitor"
-msgstr ""
+msgstr "Monitor Local del Chat de Voz"
 
 msgctxt "#30330"
 msgid "Mix your own mic into the local audio output for a mic check. Does not change what is sent to the peer."
-msgstr ""
+msgstr "Mezcla el propio micrófono en la salida de audio local para comprobarlo. No cambia lo que se envía al otro extremo."
 
 msgctxt "#30331"
 msgid "Which peripheral is plugged into controller port 1. '6D Controller' is Atari's unreleased six-degrees-of-freedom controller from the Technical Reference V10 -- three translations and three rotations, seven buttons and a Rezero control, over three banks. NO SOFTWARE ANYWHERE READS IT: the device was never shipped and this is a best attempt from the manual alone, unvalidated against any real program. Left stick translates left/right and up/down, right stick yaws and pitches, the L2/R2 triggers are fore/aft thrust and the L/R shoulders roll; A/B/C/D are the usual four face buttons, E/F are the stick clicks, and G/Rezero are Start/Select. Like the other bank-switching types the port stays a RetroPad until an axis actually moves. Note the real controller has NO Pause and NO Option button -- on hardware those come from a joypad plugged into the controller's own passthrough, which has no emulated equivalent, so both are unreachable while it is engaged. If you try this, please report what you find on the issue tracker. 'Pro Controller' is the retail six-button pad: its X/Y/Z fire buttons and Left/Right shoulder buttons alias onto keypad 9/8/7/4/6 (Atari's own SDK header and developer newsletter, docs/teamtap-procontroller-spike.md section 9 -- the TR10 manual never mentions the device, because there is nothing new for it to document). Selecting this only changes which five RetroPad buttons update those five keypad slots; the port is still an ordinary RetroPad otherwise. Because the aliasing is real hardware behaviour, a title that reads its own keypad -- weapon select, level codes, menu shortcuts -- sees genuine keypad presses from X/Y/Z/L1/R1 while this is selected, so leave it on 'Standard Joypad' unless a game specifically wants the Pro Controller. No detection method was ever published, so no title can be confirmed to require it; see docs/input-devices-user-guide.md. 'Team Tap (4-player adaptor)' is Atari's four-socket adapter: the pad you already use on this port stays as socket 0, and three more pads appear on RetroArch ports 3, 4 and 5 -- so with one Team Tap on port 1 your four players are on RetroArch ports 1, 3, 4 and 5. Everything behind the adapter is an ordinary Jaguar joypad -- the adapter rewrites the row codes so the pads never know it is there -- and titles detect it by reading socket 3, which is the one bit this adds. Known retail support is two titles: White Men Can't Jump, which needs it for 3 and 4 player games, and NBA Jam T.E., where it is optional; homebrew support is unestablished. It is inert for every other title, so leave it off unless you are playing one. Per-port button remapping and 'Numpad to Keyboard' apply to socket 0 only, so remap the extra pads from RetroArch's own Controls menu. 'Rotary (Tempest)' is the Tempest spinner: it removes Up and Down and reports wheel rotation on Left/Right instead, and is driven by relative mouse X. Its buttons (A, B, C, Option, Pause and the keypad) stay on the RetroPad, which is what a real rotary has. 'Light Gun' is the port-1 light gun: the Jaguar wires its LP pin to port 1 only, so it is not offered on port 2. Aim with whatever your frontend maps to the light gun (mouse or Wiimote); the trigger reports as the Jaguar's B button, which is what Balloons reads, and Aux A / Aux B / Start / Select reach A / C / Option / Pause. Aiming off-screen stops the aim updating, exactly as a real gun stops seeing the beam. 'Analog Joystick' and 'Driving Controller' are Atari's bank-switching analog device (one protocol, two skins) -- NO RELEASED TITLE reads it, so these exist for homebrew. Driven by the left analog stick (the driving skin also takes the L2/R2 triggers as brake/accelerator); the port stays a RetroPad until the stick actually moves, so a game that probes controller types at boot only sees the analog device if the stick is deflected first. 'Analog Stick (paddle ADC)' is a DIFFERENT device: the 8-bit converter fitted to early Jaguar motherboards, which production consoles do not have. It is the one analog interface a released game reads, though the known consumer (BattleSphere) uses port 2 for it. Driven by the left analog stick, and unlike the bank-switching types it leaves the RetroPad fully connected, because the stick's potentiometers are separate pins from the buttons. Leave it off unless a game asks for it: with no paddle selected the emulated console reports no converter fitted, exactly as real hardware does. There is no per-title default for any of these and there never will be -- selecting a rotary removes Up and Down and a gun repurposes B, so either would break the controls of anyone using a pad. Tempest 2000 hides its rotary support behind an unlock -- from SELECT GAME TYPE TO PLAY press Option on controller 1, then press Pause on BOTH controllers at once to reveal CONTROLLER TYPE. The unlock is saved to the game's EEPROM, so it is only needed once."
-msgstr ""
+msgstr "Periférico conectado al puerto de mando 1. 'Mando 6D' es el mando de seis grados de libertad que Atari nunca lanzó, descrito en la Technical Reference V10 -- tres traslaciones y tres rotaciones, siete botones y un control Rezero, en tres bancos. NINGÚN SOFTWARE LO LEE: el dispositivo nunca se comercializó y esto es una aproximación basada solo en el manual, sin validar con ningún programa real. El stick izquierdo traslada izquierda/derecha y arriba/abajo, el stick derecho controla guiñada y cabeceo, los gatillos L2/R2 son el empuje adelante/atrás y los botones L/R el alabeo; A/B/C/D son los cuatro botones frontales habituales, E/F son los clics de los sticks y G/Rezero son Start/Select. Como en los demás tipos con conmutación de bancos, el puerto sigue siendo un RetroPad hasta que un eje se mueve de verdad. El mando real NO tiene botón Pause NI Option -- en el hardware vienen de un mando conectado al paso directo del propio controlador, que no tiene equivalente emulado, así que ninguno de los dos está disponible mientras está en uso. Si se prueba, informar de los resultados en el gestor de incidencias. 'Pro Controller' es el mando comercial de seis botones: sus botones de disparo X/Y/Z y los botones superiores Izquierdo/Derecho equivalen a las teclas 9/8/7/4/6 del teclado numérico (según el propio header del SDK de Atari y su boletín para desarrolladores, docs/teamtap-procontroller-spike.md sección 9 -- el manual TR10 nunca menciona el dispositivo, porque no hay nada nuevo que documentar). Seleccionarlo solo cambia qué cinco botones del RetroPad actualizan esas cinco posiciones del teclado numérico; por lo demás, el puerto sigue siendo un RetroPad normal. Como la equivalencia es un comportamiento real del hardware, un título que lee su propio teclado numérico -- selección de arma, códigos de nivel, atajos de menú -- recibe pulsaciones reales del teclado numérico desde X/Y/Z/L1/R1 mientras esto está seleccionado, así que conviene dejarlo en 'Mando Estándar' salvo que un juego requiera expresamente el Pro Controller. Nunca se publicó un método de detección, así que no se puede confirmar que ningún título lo necesite; consultar docs/input-devices-user-guide.md. 'Team Tap (adaptador de 4 jugadores)' es el adaptador de cuatro tomas de Atari: el mando que ya se usa en este puerto queda como toma 0, y aparecen tres mandos más en los puertos 3, 4 y 5 de RetroArch -- así, con un Team Tap en el puerto 1, los cuatro jugadores están en los puertos 1, 3, 4 y 5 de RetroArch. Todo lo que hay detrás del adaptador es un mando normal de Jaguar -- el adaptador reescribe los códigos de fila para que los mandos no sepan que está ahí -- y los títulos lo detectan leyendo la toma 3, que es el único bit que añade. Tiene compatibilidad comercial conocida en dos títulos: White Men Can't Jump, que lo necesita para partidas de 3 y 4 jugadores, y NBA Jam T.E., donde es opcional; la compatibilidad en homebrew no está establecida. No hace nada en los demás títulos, así que conviene dejarlo desactivado salvo que se juegue a uno de ellos. La reasignación de botones por puerto y 'Botones del Teclado Numérico a Teclas del Teclado' solo se aplican a la toma 0, así que los mandos adicionales se reasignan desde el propio menú Controles de RetroArch. 'Rotatorio (Tempest)' es el spinner de Tempest: elimina Arriba y Abajo, informa del giro de la rueda en Izquierda/Derecha y se controla con el eje X relativo del ratón. Sus botones (A, B, C, Option, Pause y el teclado numérico) siguen en el RetroPad, como en un rotatorio real. 'Pistola de Luz' es la pistola de luz del puerto 1: la Jaguar conecta su pin LP solo al puerto 1, por lo que no se ofrece en el puerto 2. Se apunta con lo que el frontend asigne a la pistola de luz (ratón o Wiimote); el gatillo se comunica como el botón B de la Jaguar, que es el que lee Balloons, y Aux A / Aux B / Start / Select corresponden a A / C / Option / Pause. Apuntar fuera de la pantalla detiene la actualización de la puntería, igual que una pistola real deja de ver el haz. 'Joystick Analógico' y 'Mando de Conducción' son el dispositivo analógico con conmutación de bancos de Atari (un protocolo, dos carcasas) -- NINGÚN TÍTULO PUBLICADO LO LEE, así que existen para homebrew. Se controlan con el stick analógico izquierdo (la versión de conducción también usa los gatillos L2/R2 como freno/acelerador); el puerto sigue siendo un RetroPad hasta que el stick se mueve de verdad, así que un juego que detecta los tipos de mando al arrancar solo ve el dispositivo analógico si antes se ha desviado el stick. 'Stick Analógico (ADC de pala)' es un dispositivo DISTINTO: el convertidor de 8 bits montado en las primeras placas base de la Jaguar, que las consolas de producción no tienen. Es la única interfaz analógica que lee un juego publicado, aunque su usuario conocido (BattleSphere) la usa en el puerto 2. Se controla con el stick analógico izquierdo y, a diferencia de los tipos con conmutación de bancos, deja el RetroPad totalmente conectado, porque los potenciómetros del stick usan pines distintos de los botones. Dejarlo desactivado salvo que un juego lo pida: sin pala seleccionada, la consola emulada informa de que no hay convertidor montado, igual que el hardware real. No hay ningún valor por defecto por título para ninguno de ellos ni lo habrá nunca -- seleccionar un rotatorio elimina Arriba y Abajo y una pistola reutiliza B, así que cualquiera de los dos estropearía los controles de quien use un mando. Tempest 2000 oculta su compatibilidad con el rotatorio tras un desbloqueo -- desde SELECT GAME TYPE TO PLAY, pulsar Option en el mando 1 y después pulsar Pause en AMBOS mandos a la vez para mostrar CONTROLLER TYPE. El desbloqueo se guarda en la EEPROM del juego, así que solo hace falta una vez."
 
 msgctxt "#30332"
 msgid "Team Tap (4-player adaptor)"
-msgstr ""
+msgstr "Team Tap (adaptador de 4 jugadores)"
 
 msgctxt "#30333"
 msgid "Pro Controller (6-button)"
-msgstr ""
+msgstr "Pro Controller (6 botones)"
 
 msgctxt "#30334"
 msgid "Analog Stick (paddle ADC)"
-msgstr ""
+msgstr "Stick Analógico (ADC de pala)"
 
 msgctxt "#30335"
 msgid "6D Controller (bank-switching)"
-msgstr ""
+msgstr "Mando 6D (conmutación de bancos)"
 
 msgctxt "#30336"
 msgid "Which peripheral is plugged into controller port 2. '6D Controller' is Atari's unreleased six-degrees-of-freedom controller from the Technical Reference V10 -- three translations and three rotations, seven buttons and a Rezero control, over three banks. NO SOFTWARE ANYWHERE READS IT: the device was never shipped and this is a best attempt from the manual alone, unvalidated against any real program. Left stick translates left/right and up/down, right stick yaws and pitches, the L2/R2 triggers are fore/aft thrust and the L/R shoulders roll; A/B/C/D are the usual four face buttons, E/F are the stick clicks, and G/Rezero are Start/Select. Like the other bank-switching types the port stays a RetroPad until an axis actually moves. Note the real controller has NO Pause and NO Option button -- on hardware those come from a joypad plugged into the controller's own passthrough, which has no emulated equivalent, so both are unreachable while it is engaged. If you try this, please report what you find on the issue tracker. 'Pro Controller' is the retail six-button pad: its X/Y/Z fire buttons and Left/Right shoulder buttons alias onto keypad 9/8/7/4/6 (Atari's own SDK header and developer newsletter, docs/teamtap-procontroller-spike.md section 9 -- the TR10 manual never mentions the device, because there is nothing new for it to document). Selecting this only changes which five RetroPad buttons update those five keypad slots; the port is still an ordinary RetroPad otherwise. Because the aliasing is real hardware behaviour, a title that reads its own keypad -- weapon select, level codes, menu shortcuts -- sees genuine keypad presses from X/Y/Z/L1/R1 while this is selected, so leave it on 'Standard Joypad' unless a game specifically wants the Pro Controller. No detection method was ever published, so no title can be confirmed to require it; see docs/input-devices-user-guide.md. 'Team Tap (4-player adaptor)' is Atari's four-socket adapter: the pad you already use on this port stays as socket 0, and three more pads appear on RetroArch ports 6, 7 and 8. Everything behind the adapter is an ordinary Jaguar joypad -- the adapter rewrites the row codes so the pads never know it is there -- and titles detect it by reading socket 3, which is the one bit this adds. Known retail support is two titles: White Men Can't Jump, which needs it for 3 and 4 player games, and NBA Jam T.E., where it is optional; homebrew support is unestablished. It is inert for every other title, so leave it off unless you are playing one. Per-port button remapping and 'Numpad to Keyboard' apply to socket 0 only, so remap the extra pads from RetroArch's own Controls menu. 'Atari ST / PS2 Mouse' is the wiring used by the AtariAge and Brewing Academy ST adapters and by PS/2 mouse adapters. 'Amiga Mouse (ST adapter)' is an Amiga mouse plugged into an ST-wired adapter -- this is what an in-game 'Atari / Amiga' selector normally chooses between. 'Amiga Mouse (Amiga adapter)' is the rarer dedicated adapter. A mouse asserts its state in every row scan, exactly as the real row-blind adapter does, so the port-2 RetroPad is disconnected while one is selected. 'Rotary (Tempest)' is the Tempest spinner: it removes Up and Down and reports wheel rotation on Left/Right instead, and is driven by relative mouse X. Its buttons stay on the RetroPad. Tempest 2000 hides its rotary support behind an unlock -- from SELECT GAME TYPE TO PLAY press Option on controller 1, then press Pause on BOTH controllers at once to reveal CONTROLLER TYPE. The unlock is saved to the game's EEPROM, so it is only needed once. 'Analog Joystick' and 'Driving Controller' are Atari's bank-switching analog device (one protocol, two skins) -- NO RELEASED TITLE reads it, so these exist for homebrew. Driven by the left analog stick (the driving skin also takes the L2/R2 triggers as brake/accelerator); the port stays a RetroPad until the stick actually moves, so a game that probes controller types at boot only sees the analog device if the stick is deflected first. 'Analog Stick (paddle ADC)' is a DIFFERENT device: the 8-bit converter fitted to early Jaguar motherboards, which production consoles do not have. It is the one analog interface a released game reads -- BattleSphere and BattleSphere Gold, which also need their own Gameplay Options > 2nd Controller set to Analog Stick. Driven by the left analog stick, and unlike the bank-switching types it leaves the RetroPad fully connected, because the stick's potentiometers are separate pins from the buttons. Leave it off unless a game asks for it: with no paddle selected the emulated console reports no converter fitted, exactly as real hardware does."
-msgstr ""
+msgstr "Periférico conectado al puerto de mando 2. 'Mando 6D' es el mando de seis grados de libertad que Atari nunca lanzó, descrito en la Technical Reference V10 -- tres traslaciones y tres rotaciones, siete botones y un control Rezero, en tres bancos. NINGÚN SOFTWARE LO LEE: el dispositivo nunca se comercializó y esto es una aproximación basada solo en el manual, sin validar con ningún programa real. El stick izquierdo traslada izquierda/derecha y arriba/abajo, el stick derecho controla guiñada y cabeceo, los gatillos L2/R2 son el empuje adelante/atrás y los botones L/R el alabeo; A/B/C/D son los cuatro botones frontales habituales, E/F son los clics de los sticks y G/Rezero son Start/Select. Como en los demás tipos con conmutación de bancos, el puerto sigue siendo un RetroPad hasta que un eje se mueve de verdad. El mando real NO tiene botón Pause NI Option -- en el hardware vienen de un mando conectado al paso directo del propio controlador, que no tiene equivalente emulado, así que ninguno de los dos está disponible mientras está en uso. Si se prueba, informar de los resultados en el gestor de incidencias. 'Pro Controller' es el mando comercial de seis botones: sus botones de disparo X/Y/Z y los botones superiores Izquierdo/Derecho equivalen a las teclas 9/8/7/4/6 del teclado numérico (según el propio header del SDK de Atari y su boletín para desarrolladores, docs/teamtap-procontroller-spike.md sección 9 -- el manual TR10 nunca menciona el dispositivo, porque no hay nada nuevo que documentar). Seleccionarlo solo cambia qué cinco botones del RetroPad actualizan esas cinco posiciones del teclado numérico; por lo demás, el puerto sigue siendo un RetroPad normal. Como la equivalencia es un comportamiento real del hardware, un título que lee su propio teclado numérico -- selección de arma, códigos de nivel, atajos de menú -- recibe pulsaciones reales del teclado numérico desde X/Y/Z/L1/R1 mientras esto está seleccionado, así que conviene dejarlo en 'Mando Estándar' salvo que un juego requiera expresamente el Pro Controller. Nunca se publicó un método de detección, así que no se puede confirmar que ningún título lo necesite; consultar docs/input-devices-user-guide.md. 'Team Tap (adaptador de 4 jugadores)' es el adaptador de cuatro tomas de Atari: el mando que ya se usa en este puerto queda como toma 0, y aparecen tres mandos más en los puertos 6, 7 y 8 de RetroArch. Todo lo que hay detrás del adaptador es un mando normal de Jaguar -- el adaptador reescribe los códigos de fila para que los mandos no sepan que está ahí -- y los títulos lo detectan leyendo la toma 3, que es el único bit que añade. Tiene compatibilidad comercial conocida en dos títulos: White Men Can't Jump, que lo necesita para partidas de 3 y 4 jugadores, y NBA Jam T.E., donde es opcional; la compatibilidad en homebrew no está establecida. No hace nada en los demás títulos, así que conviene dejarlo desactivado salvo que se juegue a uno de ellos. La reasignación de botones por puerto y 'Botones del Teclado Numérico a Teclas del Teclado' solo se aplican a la toma 0, así que los mandos adicionales se reasignan desde el propio menú Controles de RetroArch. 'Ratón Atari ST / PS2' es el cableado que usan los adaptadores ST de AtariAge y Brewing Academy y los adaptadores de ratón PS/2. 'Ratón Amiga (adaptador ST)' es un ratón Amiga conectado a un adaptador con cableado ST -- es lo que normalmente elige un selector 'Atari / Amiga' dentro del juego. 'Ratón Amiga (adaptador Amiga)' es el adaptador dedicado, menos común. Un ratón comunica su estado en cada escaneo de fila, igual que el adaptador real que no distingue filas, así que el RetroPad del puerto 2 se desconecta mientras hay uno seleccionado. 'Rotatorio (Tempest)' es el spinner de Tempest: elimina Arriba y Abajo, informa del giro de la rueda en Izquierda/Derecha y se controla con el eje X relativo del ratón. Sus botones siguen en el RetroPad. Tempest 2000 oculta su compatibilidad con el rotatorio tras un desbloqueo -- desde SELECT GAME TYPE TO PLAY, pulsar Option en el mando 1 y después pulsar Pause en AMBOS mandos a la vez para mostrar CONTROLLER TYPE. El desbloqueo se guarda en la EEPROM del juego, así que solo hace falta una vez. 'Joystick Analógico' y 'Mando de Conducción' son el dispositivo analógico con conmutación de bancos de Atari (un protocolo, dos carcasas) -- NINGÚN TÍTULO PUBLICADO LO LEE, así que existen para homebrew. Se controlan con el stick analógico izquierdo (la versión de conducción también usa los gatillos L2/R2 como freno/acelerador); el puerto sigue siendo un RetroPad hasta que el stick se mueve de verdad, así que un juego que detecta los tipos de mando al arrancar solo ve el dispositivo analógico si antes se ha desviado el stick. 'Stick Analógico (ADC de pala)' es un dispositivo DISTINTO: el convertidor de 8 bits montado en las primeras placas base de la Jaguar, que las consolas de producción no tienen. Es la única interfaz analógica que lee un juego publicado -- BattleSphere y BattleSphere Gold, que además necesitan su propia opción Gameplay Options > 2nd Controller en Analog Stick. Se controla con el stick analógico izquierdo y, a diferencia de los tipos con conmutación de bancos, deja el RetroPad totalmente conectado, porque los potenciómetros del stick usan pines distintos de los botones. Dejarlo desactivado salvo que un juego lo pida: sin pala seleccionada, la consola emulada informa de que no hay convertidor montado, igual que el hardware real."
 
 msgctxt "#30337"
 msgid "Record CD command/response traffic and seek/FIFO transitions to a bounded ring buffer, dumped to the RetroArch log when the cd_seek_wedge watchdog fires. For troubleshooting Jaguar CD boot and data-transfer bugs, not for normal play. Can also be forced on headlessly with the VJ_CD_TRACE=1 environment variable."
-msgstr ""
+msgstr "Registra el tráfico de comandos/respuestas del CD y las transiciones de búsqueda/FIFO en un búfer circular limitado, que se vuelca al log de RetroArch cuando salta el watchdog cd_seek_wedge. Para solucionar errores de arranque y transferencia de datos de la Jaguar CD, no para jugar normalmente. También se puede forzar sin interfaz con la variable de entorno VJ_CD_TRACE=1."
 
 msgctxt "#30338"
 msgid "Write every unique blitter source tile the title uses to <system dir>/vj_texdump/<cart CRC32>/ as a PNG preview plus a manifest row, for HD texture pack authoring. Tiles are identified by a hash of their raw source bytes; the palette is advisory metadata, never identity. Takes effect immediately, no restart needed. Developer-facing: leave disabled for normal play."
-msgstr ""
+msgstr "Escribe cada tile de origen único del blitter que usa el título en <system dir>/vj_texdump/<cart CRC32>/ como vista previa PNG más una fila de manifiesto, para crear packs de texturas HD. Los tiles se identifican por un hash de sus bytes de origen sin procesar; la paleta son metadatos orientativos, nunca identidad. Surte efecto de inmediato, sin reiniciar. Orientado a desarrolladores: dejar desactivado para jugar normalmente."
 
 msgctxt "#30339"
 msgid "GDB Debug Stub (Restart)"
-msgstr ""
+msgstr "Stub de Depuración GDB (Reiniciar)"
 
 msgctxt "#30341"
 msgid "GDB Stub: Network Binding (Debug)"
-msgstr ""
+msgstr "Stub GDB: Vinculación de Red (Depuración)"
 
 msgctxt "#30343"
 msgid "Loopback (this machine only)"
-msgstr ""
+msgstr "Loopback (solo este equipo)"
 
 msgctxt "#30344"
 msgid "LAN (local network -- see warning)"
-msgstr ""
+msgstr "LAN (red local -- ver advertencia)"
 
 msgctxt "#30345"
 msgid "GDB Stub Port (Restart)"
-msgstr ""
+msgstr "Puerto del Stub GDB (Reiniciar)"
 
 msgctxt "#30347"
 msgid "GDB Stub: Halt At Boot (Restart)"
-msgstr ""
+msgstr "Stub GDB: Detener al Arrancar (Reiniciar)"
 
 msgctxt "#30349"
 msgid "GDB Stub: Halt Timeout"
-msgstr ""
+msgstr "Stub GDB: Tiempo Límite de Detención"
 
 msgctxt "#30351"
 msgid "30 seconds"
-msgstr ""
+msgstr "30 segundos"
 
 msgctxt "#30352"
 msgid "60 seconds"
-msgstr ""
+msgstr "60 segundos"
 
 msgctxt "#30353"
 msgid "5 minutes"
-msgstr ""
+msgstr "5 minutos"
 
 msgctxt "#30354"
 msgid "Speed"
-msgstr ""
+msgstr "Velocidad"
 
 msgctxt "#30355"
 msgid "Make the emulator faster. Two kinds, and the difference matters: the fast-forward options cost nothing (identical picture and sound, just less work), while the overclocks change what the game itself computes and can break it."
-msgstr ""
+msgstr "Hace más rápido el emulador. Hay dos tipos, y la diferencia importa: las opciones de avance rápido no tienen coste (imagen y sonido idénticos, solo menos trabajo), mientras que los overclocks cambian lo que calcula el propio juego y pueden hacerlo fallar."
 
 msgctxt "#30356"
 msgid "RISC Idle-Loop Fast-Forward (GPU + DSP)"
-msgstr ""
+msgstr "Avance Rápido de Bucles de Espera RISC (GPU + DSP)"
 
 msgctxt "#30358"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render the same scene every engine cycle while the player is idle). Output is bit-identical by construction. Enabled per title via the enhancement database; not available for CD content. 'Verify' never skips -- it runs every would-be skip and logs any divergence, for validating new titles. Switches off DSP Idle-Loop Fast-Forward while enabled."
-msgstr ""
+msgstr "Omite los blits cuyas entradas no han cambiado de forma demostrable desde un blit idéntico anterior (algunos títulos vuelven a renderizar la misma escena en cada ciclo del motor mientras el jugador está inactivo). La salida es idéntica bit a bit por diseño. Se activa por título mediante la base de datos de mejoras; no disponible para contenido en CD. 'Verificar' nunca omite nada -- ejecuta cada blit que se omitiría y registra cualquier diferencia, para validar títulos nuevos. Desactiva el Avance Rápido de Bucles de Espera del DSP mientras está activado."
 
 msgctxt "#30359"
 msgid "Frameskip"
-msgstr ""
+msgstr "Salto de Fotogramas"
 
 msgctxt "#30360"
 msgid "Skip presenting frames to avoid audio buffer under-run (crackling) on hardware too slow to render every frame. 'Auto' skips a frame when the frontend advises an under-run is likely; 'Auto (Threshold)' skips whenever the audio buffer occupancy falls below the chosen percentage (higher = skips earlier and more often). Presentation only: the emulated machine runs every frame in full either way, so save states, run-ahead and netplay are unaffected. Requires frontend support for audio buffer status reporting; without it, all values behave as Disabled."
-msgstr ""
+msgstr "Omite la presentación de fotogramas para evitar el vaciado del búfer de audio (chasquidos) en hardware demasiado lento para renderizar todos los fotogramas. 'Automático' omite un fotograma cuando el frontend avisa de que es probable un vaciado; 'Automático (Umbral)' omite siempre que la ocupación del búfer de audio baja del porcentaje elegido (más alto = omite antes y más a menudo). Solo afecta a la presentación: la máquina emulada ejecuta todos los fotogramas completos en cualquier caso, así que los guardados rápidos, el run-ahead y el netplay no se ven afectados. Requiere que el frontend informe del estado del búfer de audio; sin ello, todos los valores se comportan como Desactivado."
 
 msgctxt "#30361"
 msgid "Auto"
-msgstr ""
+msgstr "Automático"
 
 msgctxt "#30362"
 msgid "Auto (Threshold 15%)"
-msgstr ""
+msgstr "Automático (Umbral 15%)"
 
 msgctxt "#30363"
 msgid "Auto (Threshold 30%)"
-msgstr ""
+msgstr "Automático (Umbral 30%)"
 
 msgctxt "#30364"
 msgid "Auto (Threshold 45%)"
-msgstr ""
+msgstr "Automático (Umbral 45%)"
 
 msgctxt "#30365"
 msgid "Frameskip Maximum"
-msgstr ""
+msgstr "Máximo de Salto de Fotogramas"
 
 msgctxt "#30366"
 msgid "Cap on how many frames in a row Frameskip may skip before one is always presented, so the screen keeps moving even while the audio buffer stays low. Has no effect while Frameskip is disabled."
-msgstr ""
+msgstr "Límite de fotogramas seguidos que el Salto de Fotogramas puede omitir antes de presentar siempre uno, para que la pantalla siga moviéndose aunque el búfer de audio siga bajo. No tiene efecto mientras el Salto de Fotogramas está desactivado."
 
 msgctxt "#30367"
 msgid "Enhancement Profile (Per-Title Defaults)"
-msgstr ""
+msgstr "Perfil de Mejoras (Valores por Defecto por Título)"
 
 msgctxt "#30368"
 msgid "Decide whether the per-title enhancement database may switch on expensive visual enhancements (Internal Resolution 2x, True Color) by default for recognized games. 'Quality' always applies them. 'Performance' never does. 'Auto' applies them on capable hardware, but suppresses them on 32-bit ARM devices and drops them early in a session if the audio buffer reports the machine cannot keep up (the same signal Frameskip uses). Only database-supplied DEFAULTS are affected: any option you set yourself always wins, whatever the profile says."
-msgstr ""
+msgstr "Decide si la base de datos de mejoras por título puede activar por defecto mejoras visuales costosas (Resolución Interna 2x, Color Verdadero) en los juegos reconocidos. 'Calidad' siempre las aplica. 'Rendimiento' nunca. 'Automático' las aplica en hardware capaz, pero las suprime en dispositivos ARM de 32 bits y las retira al principio de la sesión si el búfer de audio indica que la máquina no da abasto (la misma señal que usa el Salto de Fotogramas). Solo afecta a los valores POR DEFECTO de la base de datos: cualquier opción establecida manualmente siempre tiene prioridad, diga lo que diga el perfil."
 
 msgctxt "#30369"
 msgid "Quality"
-msgstr ""
+msgstr "Calidad"
 
 msgctxt "#30370"
 msgid "Performance"
-msgstr ""
+msgstr "Rendimiento"
 
 msgctxt "#30373"
 msgid "Hardware Timing (Experimental)"
-msgstr ""
+msgstr "Temporización del Hardware (Experimental)"
 
 msgctxt "#30374"
 msgid "Make the emulator slower and more like real silicon. The opposite of Speed above: these exist because parts of the machine are modelled as free, which lets some games run too fast. Still being calibrated."
-msgstr ""
+msgstr "Hace el emulador más lento y más parecido al silicio real. Lo contrario de Velocidad: existen porque partes de la máquina se modelan sin coste, lo que hace que algunos juegos vayan demasiado rápido. Todavía se está calibrando."
 
 msgctxt "#30377"
 msgid "Restart required: applied when content is loaded. Render internally at a multiple of the Jaguar's native resolution. Presentation only: the game-visible framebuffer and all emulation timing are unchanged. Combines with True Color."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Renderiza internamente a un múltiplo de la resolución nativa de la Jaguar. Solo afecta a la presentación: el framebuffer visible para el juego y toda la temporización de la emulación no cambian. Se combina con Color Verdadero."
 
 msgctxt "#30378"
 msgid "Restart required: applied when content is loaded. Apply per-game byte patches from the enhancement database to the loaded cartridge image (game-side fixes that no core option can express). Off by default. Each patch verifies the bytes it expects and writes nothing if they differ, so it cannot corrupt a dump it was not written for. Cartridge content only."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Aplica parches de bytes por juego de la base de datos de mejoras a la imagen de cartucho cargada (correcciones del lado del juego que ninguna opción del núcleo puede expresar). Desactivado por defecto. Cada parche comprueba los bytes que espera y no escribe nada si son distintos, por lo que no puede dañar un volcado para el que no se escribió. Solo contenido en cartucho."
 
 msgctxt "#30379"
 msgid "Restart required: applied when content is loaded. Emulate a PAL Jaguar instead of NTSC."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Emula una Jaguar PAL en lugar de NTSC."
 
 msgctxt "#30380"
 msgid "Restart required: applied when content is loaded. Which BIOS a CARTRIDGE boots with. 'HLE' has the core emulate the BIOS setup and services itself: most commercial titles boot faster and the boot animation is skipped. 'Real' runs the actual Jaguar boot ROM, which some titles require. Both boot ROM images are built into the core, so neither setting needs a file. GPU-only/jagcrypt carts (BootIntro demos) turn the real boot ROM on even when this is set to HLE -- they contain no 68K program for HLE to start. Ignored for CD content: 'CD Boot Mode' decides there."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. BIOS con la que arranca un CARTUCHO. Con 'HLE' el propio núcleo emula la configuración y los servicios de la BIOS: la mayoría de los títulos comerciales arrancan más rápido y se omite la animación de arranque. 'Real' ejecuta la ROM de arranque real de la Jaguar, que algunos títulos requieren. Las dos imágenes de ROM de arranque están integradas en el núcleo, así que ningún ajuste necesita archivos. Los cartuchos solo GPU/jagcrypt (demos BootIntro) activan la ROM de arranque real aunque esto esté en HLE -- no contienen ningún programa 68K que HLE pueda iniciar. Se ignora con contenido en CD: ahí decide 'Modo de Arranque de CD'."
 
 msgctxt "#30381"
 msgid "Restart required: applied when content is loaded. Which console boot ROM a CARTRIDGE uses when 'BIOS (Cartridges)' is Real, or when a GPU-only/jagcrypt cart turns the boot ROM on. 'Series K' is the original Jaguar; 'Model M' is the later revision (patch address $4804) most size-coded BootIntros are built for. Both are built into the core. 'Custom' loads a 128 KB image from the system directory (jagboot.rom, boot.rom, boot0.rom, or a named '[BIOS] Atari Jaguar...' file), identified by checksum and logged, falling back to Series K if none is found. A jagboot_m.rom in the system directory replaces the built-in Model M image. Ignored for CD content."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. ROM de arranque de la consola que usa un CARTUCHO cuando 'BIOS (Cartuchos)' está en Real, o cuando un cartucho solo GPU/jagcrypt activa la ROM de arranque. 'Serie K' es la Jaguar original; 'Modelo M' es la revisión posterior (dirección de parche $4804) para la que están hechas la mayoría de las BootIntros de tamaño reducido. Las dos están integradas en el núcleo. 'Personalizado' carga una imagen de 128 KB del directorio system (jagboot.rom, boot.rom, boot0.rom o un archivo con nombre '[BIOS] Atari Jaguar...'), identificada por suma de comprobación y registrada, y recurre a Serie K si no encuentra ninguna. Un jagboot_m.rom en el directorio system sustituye la imagen Modelo M integrada. Se ignora con contenido en CD."
 
 msgctxt "#30382"
 msgid "Restart required: applied when content is loaded. Emulate the Jaguar GameDrive (JagGD) flash cartridge: its detection/install interface and 1 MB bank switching over up to 16 MB of cart SDRAM. 'Auto' turns it on only for ROM images larger than the 6 MB cartridge window. 'Enabled' forces it on for smaller images too, for GD-locked homebrew that refuses to boot without the cart (BigPEmu calls this Force JGD). Without it, GD-locked titles hang at boot exactly as on a stock console."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Emula el cartucho flash Jaguar GameDrive (JagGD): su interfaz de detección/instalación y la conmutación de bancos de 1 MB sobre hasta 16 MB de SDRAM del cartucho. 'Automático' lo activa solo con imágenes ROM mayores que la ventana de cartucho de 6 MB. 'Activado' lo fuerza también con imágenes más pequeñas, para homebrew bloqueado por GD que no arranca sin el cartucho (BigPEmu lo llama Force JGD). Sin él, los títulos bloqueados por GD se cuelgan al arrancar, igual que en una consola de serie."
 
 msgctxt "#30383"
 msgid "Jaguar GameDrive SD Card"
-msgstr ""
+msgstr "Tarjeta SD de Jaguar GameDrive"
 
 msgctxt "#30384"
 msgid "The GameDrive's SD card, as a folder on this device: 'jaggd-sd' inside the frontend's save directory (system directory if there is none). Homebrew that reads or writes its own files through the GameDrive file API (JagOS, streamed assets, screenshots) uses it. Paths are confined to that folder. 'Read-only' lets software read files but never create or change one. Only active when the GameDrive itself is."
-msgstr ""
+msgstr "La tarjeta SD del GameDrive, como una carpeta de este dispositivo: 'jaggd-sd' dentro del directorio de guardado del frontend (o del directorio system si no lo hay). La usa el homebrew que lee o escribe sus propios archivos mediante la API de archivos del GameDrive (JagOS, recursos en streaming, capturas de pantalla). Las rutas están limitadas a esa carpeta. 'Solo lectura' permite al software leer archivos, pero nunca crearlos ni modificarlos. Solo está activa cuando lo está el propio GameDrive."
 
 msgctxt "#30385"
 msgid "Read/write"
-msgstr ""
+msgstr "Lectura/escritura"
 
 msgctxt "#30386"
 msgid "Read-only"
-msgstr ""
+msgstr "Solo lectura"
 
 msgctxt "#30387"
 msgid "Restart required: applied when content is loaded. Which CD BIOS the real-BIOS boot path uses. 'Retail' is the standard consumer BIOS; 'Developer' is the dev-kit BIOS, which applies less strict disc checks and can boot images the retail BIOS refuses. Both are built into the core, so no files are required; a CD BIOS ROM file in the system directory is preferred over the built-in image, and this setting picks which file wins when both types are present. Only has an effect when 'CD Boot Mode' is 'Real BIOS' or 'Auto' -- the HLE boot path never runs a CD BIOS."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. BIOS de CD que usa el arranque con BIOS real. 'Comercial' es la BIOS estándar de consumo; 'Desarrollador' es la BIOS del kit de desarrollo, que aplica comprobaciones de disco menos estrictas y puede arrancar imágenes que la BIOS comercial rechaza. Las dos están integradas en el núcleo, así que no hace falta ningún archivo; un archivo ROM de BIOS de CD del directorio system tiene preferencia sobre la imagen integrada, y este ajuste decide qué archivo se usa cuando hay de ambos tipos. Solo tiene efecto cuando 'Modo de Arranque de CD' es 'BIOS Real' o 'Automático' -- el arranque HLE nunca ejecuta una BIOS de CD."
 
 msgctxt "#30388"
 msgid "Restart required: applied when content is loaded. How Jaguar CD discs boot. OVERRIDES the 'BIOS (Cartridges)' setting for CD content. 'HLE' emulates the CD BIOS services directly with the console boot ROM off -- fastest and the most broadly compatible. 'Real BIOS' runs an actual CD BIOS with the boot ROM on: more faithful, and verified clean across all 5 tested FMV titles (Dragon's Lair, Space Ace, BrainDead 13, Blue Lightning, Highlander) in 15,000-frame probes. It prefers a CD BIOS ROM file from the system directory (several common names and the usual Jaguar / Jaguar CD sub-folders are searched) and otherwise uses the built-in image chosen by 'CD BIOS Type', so no files are required. 'Auto' is currently identical to 'Real BIOS'. If no CD BIOS can be staged at all, the core falls back to HLE rather than failing. Audio-only (Red Book) CDs always use the real BIOS regardless of this setting, since HLE has no game code to boot from."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Cómo arrancan los discos de Jaguar CD. ANULA el ajuste 'BIOS (Cartuchos)' para el contenido en CD. 'HLE' emula directamente los servicios de la BIOS de CD con la ROM de arranque de la consola desactivada -- lo más rápido y lo más compatible. 'BIOS Real' ejecuta una BIOS de CD real con la ROM de arranque activada: más fiel, y verificada sin fallos en los 5 títulos FMV probados (Dragon's Lair, Space Ace, BrainDead 13, Blue Lightning, Highlander) en pruebas de 15,000 fotogramas. Da preferencia a un archivo ROM de BIOS de CD del directorio system (busca varios nombres habituales y en las subcarpetas habituales Jaguar / Jaguar CD) y, si no, usa la imagen integrada elegida en 'Tipo de BIOS de CD', así que no hace falta ningún archivo. 'Automático' es actualmente idéntico a 'BIOS Real'. Si no se puede preparar ninguna BIOS de CD, el núcleo recurre a HLE en lugar de fallar. Los CD solo de audio (Red Book) siempre usan la BIOS real, independientemente de este ajuste, ya que HLE no tiene código de juego desde el que arrancar."
 
 msgctxt "#30389"
 msgid "Restart required: applied when content is loaded. Emulate the Memory Track save cartridge alongside the CD unit, as on real hardware. CD games detect it and save settings, progress and high scores to its 128 KB NVRAM (stored in the save file). Disable to emulate a console without the cartridge -- games will warn that game information cannot be saved."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Emula el cartucho de guardado Memory Track junto a la unidad de CD, como en el hardware real. Los juegos en CD lo detectan y guardan los ajustes, el progreso y las puntuaciones máximas en su NVRAM de 128 KB (almacenada en el archivo de guardado). Desactivar para emular una consola sin el cartucho -- los juegos avisarán de que no se puede guardar la información de la partida."
 
 msgctxt "#30390"
 msgid "Restart required: applied when content is loaded. Open a GDB remote debugging server on localhost so a debugger can inspect the emulated machine. Developer-facing; leave disabled for normal play. By default the server listens only on 127.0.0.1 and is not reachable from another machine; 'GDB Stub: Network Binding' can widen that to your local network, with the security consequences described there."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Abre un servidor de depuración remota GDB en localhost para que un depurador pueda inspeccionar la máquina emulada. Orientado a desarrolladores; dejar desactivado para jugar normalmente. Por defecto, el servidor solo escucha en 127.0.0.1 y no es accesible desde otro equipo; 'Stub GDB: Vinculación de Red' puede ampliarlo a la red local, con las consecuencias de seguridad que se describen allí."
 
 msgctxt "#30391"
 msgid "Restart required: applied when content is loaded. Which addresses the GDB stub will accept debugger connections from. 'Loopback' (default) accepts only connections from this same machine -- on a phone, tablet or TV that means nothing outside the device can ever reach it. 'LAN' additionally accepts connections from your local network, so you can debug a game running on another device from your computer. SECURITY: the GDB protocol has NO authentication of any kind. While the stub is open, anyone who can reach the port can read and write the emulated machine's memory and control its execution. Only use 'LAN' on a network you trust, only while you are actually debugging, and turn it back off afterwards. Connections from public (non-private) addresses are refused and logged even in 'LAN' mode. Has no effect unless GDB Stub is enabled."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Direcciones desde las que el stub GDB acepta conexiones del depurador. 'Loopback' (por defecto) solo acepta conexiones de este mismo equipo -- en un teléfono, tableta o TV, eso significa que nada fuera del dispositivo puede acceder. 'LAN' acepta además conexiones de la red local, lo que permite depurar desde el ordenador un juego que se ejecuta en otro dispositivo. SEGURIDAD: el protocolo GDB NO tiene ningún tipo de autenticación. Mientras el stub está abierto, cualquiera que pueda acceder al puerto puede leer y escribir la memoria de la máquina emulada y controlar su ejecución. Usar 'LAN' solo en una red de confianza, solo mientras se está depurando, y volver a desactivarlo después. Las conexiones desde direcciones públicas (no privadas) se rechazan y se registran incluso en el modo 'LAN'. No tiene efecto si el Stub GDB no está activado."
 
 msgctxt "#30392"
 msgid "Restart required: applied when content is loaded. TCP port for the GDB debug stub. Change this only if another program already uses the default."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Puerto TCP del stub de depuración GDB. Cambiarlo solo si otro programa ya usa el puerto por defecto."
 
 msgctxt "#30393"
 msgid "Restart required: applied when content is loaded. Halt the 68000 before its very first instruction and wait for a GDB client to attach, so a boot-time fault can be debugged instead of running to completion before you connect. Only takes effect while the GDB Debug Stub option above is enabled."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Detiene el 68000 antes de su primera instrucción y espera a que se conecte un cliente GDB, para poder depurar un fallo durante el arranque en lugar de que se ejecute por completo antes de conectarse. Solo tiene efecto mientras está activada la opción Stub de Depuración GDB de arriba."
 
 msgctxt "#30394"
 msgid "Restart required: applied when content is loaded. If the machine is halted at a breakpoint with no client activity for this long, resume automatically and log it loudly, so a forgotten debug session does not look like a hang forever. 'Off' means a halt waits indefinitely -- the default, because silently resuming a debugged machine is worse than a freeze for the developers this option is for."
-msgstr ""
+msgstr "Requiere reinicio: se aplica al cargar el contenido. Si la máquina está detenida en un punto de interrupción sin actividad del cliente durante este tiempo, se reanuda automáticamente y se registra de forma visible, para que una sesión de depuración olvidada no parezca un cuelgue indefinido. 'Apagado' significa que una detención espera indefinidamente -- es el valor por defecto, porque reanudar en silencio una máquina en depuración es peor que una congelación para los desarrolladores a los que va dirigida esta opción."
 
 msgctxt "#30395"
 msgid "Fast-forward the GPU and DSP through provably redundant iterations of a wait loop -- the largest single speed-up the core offers (66-87% less DSP interpretation and 60%+ less GPU interpretation on the titles measured). Bit-exact by construction: registers, flags, cycles and instruction count land exactly where interpreting would have left them, so save states, run-ahead and netplay are unaffected. On by default: the corpus sweep behind #708 ran 148 cart images plus 6 CD spot-checks off-vs-on and every single one was byte-identical (framebuffer, audio and savestate hash streams). If a title looks or sounds wrong with it on, turn it off and please report it. IMPORTANT: DRAM Timing, GPU/DSP Pipeline Timing or Blit Memoization switches this off entirely, so turning one of those on costs you this speed-up on top of its own cost. The RISC and M68K clock scales and Blitter Bus Timing do not affect it: it stays exact when overclocked."
-msgstr ""
+msgstr "Avanza rápido la GPU y el DSP por las iteraciones demostrablemente redundantes de un bucle de espera -- la mayor aceleración individual que ofrece el núcleo (66-87% menos de interpretación del DSP y más de un 60% menos de interpretación de la GPU en los títulos medidos). Exacto bit a bit por diseño: los registros, los flags, los ciclos y el número de instrucciones quedan exactamente donde los habría dejado la interpretación, así que los guardados rápidos, el run-ahead y el netplay no se ven afectados. Activado por defecto: la prueba de corpus de #708 ejecutó 148 imágenes de cartucho más 6 comprobaciones puntuales de CD con y sin la opción, y todas fueron idénticas byte a byte (flujos de hash de framebuffer, audio y guardado rápido). Si un título se ve o suena mal con ella activada, desactivarla e informar del problema. IMPORTANTE: Temporización de DRAM, Temporización del Pipeline GPU/DSP o Memoización de Blits la desactivan por completo, así que activar una de ellas supone perder esta aceleración además de su propio coste. Las escalas de reloj RISC y M68K y la Temporización del Bus del Blitter no la afectan: sigue siendo exacta con overclock."
 
 msgctxt "#30396"
 msgid "Run the 68000 at a multiple of its stock ~13.3 MHz. An enhancement, not an accuracy fix, and it helps less often than you would think: AvP and Checkered Flag were both measured and neither gained anything (AvP is locked to one frame per 5 fields; Checkered Flag caps itself in software), because most Jaguar games are paced by a field lock or their own frame cap rather than by CPU speed. It may also break titles that depend on stock CPU timing. Timers and bus costs stay at stock speed. If an overclocked game misbehaves, try the Hardware Timing options in their own category. Report bugs only at 1x."
-msgstr ""
+msgstr "Ejecuta el 68000 a un múltiplo de sus ~13.3 MHz de serie. Es una mejora, no una corrección de precisión, y ayuda menos de lo que cabría esperar: se midieron AvP y Checkered Flag y ninguno ganó nada (AvP está fijado a un fotograma cada 5 campos; Checkered Flag se limita por software), porque la mayoría de los juegos de Jaguar marcan su ritmo con un bloqueo de campo o su propio límite de fotogramas, no con la velocidad de la CPU. También puede hacer fallar los títulos que dependen de la temporización de serie de la CPU. Los temporizadores y los costes de bus se mantienen a la velocidad de serie. Si un juego con overclock no funciona bien, probar las opciones de Temporización del Hardware en su propia categoría. Informar de errores solo a 1x."
 
 msgctxt "#30397"
 msgid "Run the GPU and DSP at a multiple of their stock ~26.6 MHz. An enhancement, not an accuracy fix: extra cycles can lift GPU-bound framerates. Audio pacing and timers stay at stock speed, so nothing pitch-shifts. May break titles that depend on stock RISC timing; if an overclocked game misbehaves, try the Hardware Timing options in their own category. Report bugs only at 1x. RISC Idle-Loop Fast-Forward keeps working at any scale, so an overclock costs only the extra real work, not extra spinning in wait loops."
-msgstr ""
+msgstr "Ejecuta la GPU y el DSP a un múltiplo de sus ~26.6 MHz de serie. Es una mejora, no una corrección de precisión: los ciclos extra pueden aumentar la tasa de fotogramas limitada por la GPU. El ritmo del audio y los temporizadores se mantienen a la velocidad de serie, así que el tono no cambia. Puede hacer fallar los títulos que dependen de la temporización RISC de serie; si un juego con overclock no funciona bien, probar las opciones de Temporización del Hardware en su propia categoría. Informar de errores solo a 1x. El Avance Rápido de Bucles de Espera RISC sigue funcionando a cualquier escala, así que un overclock solo cuesta el trabajo real adicional, no vueltas extra en los bucles de espera."
 
 msgctxt "#30398"
 msgid "GPU/DSP Pipeline Timing (Experimental)"
-msgstr ""
+msgstr "Temporización del Pipeline GPU/DSP (Experimental)"
 
 msgctxt "#30399"
 msgid "Model the GPU's and DSP's real instruction costs: the single external-memory gateway (the DSP's behind its 16-bit bus), the register score-board and ALU interlocks. The emulated RISCs otherwise finish work 2-4x faster than silicon, which makes loops paced on render completion (Doom's menus and demo, Hover Strike) run too fast. Still being calibrated. Switches off DSP Idle-Loop Fast-Forward while enabled."
-msgstr ""
+msgstr "Modela los costes reales de las instrucciones de la GPU y el DSP: la única puerta de acceso a la memoria externa (la del DSP, tras su bus de 16 bits), el score-board de registros y los bloqueos de la ALU. De lo contrario, los RISC emulados terminan el trabajo 2-4x más rápido que el silicio, lo que hace que los bucles sincronizados con el fin del renderizado (los menús y la demo de Doom, Hover Strike) vayan demasiado rápido. Todavía se está calibrando. Desactiva el Avance Rápido de Bucles de Espera del DSP mientras está activado."
 
 msgctxt "#30400"
 msgid "Charge the 68000 the bus time each blit really takes -- on hardware the blitter is the top-priority bus master and freezes the cacheless 68000 while it runs. Zero-time blits let games paced on blit completion (Doom's menus, Hover Strike) run too fast. 'Enabled' also makes the GPU wait out its own blits; '68000 only' charges just the 68000 and leaves GPU blit chains at full speed. Still being calibrated."
-msgstr ""
+msgstr "Aplica al 68000 el tiempo de bus que tarda realmente cada blit -- en el hardware, el blitter es el maestro de bus de máxima prioridad y congela el 68000, que no tiene caché, mientras funciona. Los blits de tiempo cero hacen que los juegos sincronizados con el fin de los blits (los menús de Doom, Hover Strike) vayan demasiado rápido. 'Activado' hace además que la GPU espere a sus propios blits; 'Solo 68000' solo aplica el coste al 68000 y deja las cadenas de blits de la GPU a máxima velocidad. Todavía se está calibrando."
 
 msgctxt "#30401"
 msgid "68000 only"
-msgstr ""
+msgstr "Solo 68000"
 
 msgctxt "#30402"
 msgid "Analog Dead Zone (X)"
-msgstr ""
+msgstr "Zona Muerta Analógica (X)"
 
 msgctxt "#30403"
 msgid "Analog Dead Zone (Y)"
-msgstr ""
+msgstr "Zona Muerta Analógica (Y)"
 
 msgctxt "#30404"
 msgid "Analog Offset (X)"
-msgstr ""
+msgstr "Desplazamiento Analógico (X)"
 
 msgctxt "#30405"
 msgid "Analog Offset (Y)"
-msgstr ""
+msgstr "Desplazamiento Analógico (Y)"
 
 msgctxt "#30406"
 msgid "Analog Response Curve (X)"
-msgstr ""
+msgstr "Curva de Respuesta Analógica (X)"
 
 msgctxt "#30407"
 msgid "Analog Response Curve (Y)"
-msgstr ""
+msgstr "Curva de Respuesta Analógica (Y)"
 
 msgctxt "#30408"
 msgid "Controller Type"
-msgstr ""
+msgstr "Tipo de Mando"
 
 msgctxt "#30409"
 msgid "Numpad Buttons to Keyboard Keys"
-msgstr "Botones Pad Numérico a Teclas de Teclado"
+msgstr "Botones del Teclado Numérico a Teclas del Teclado"
 
 msgctxt "#30410"
 msgid "RetroPad Up"
@@ -1461,67 +1463,67 @@ msgstr "RetroPad Analógico Derecho Derecha"
 
 msgctxt "#30434"
 msgid "Mouse Sensitivity"
-msgstr ""
+msgstr "Sensibilidad del Ratón"
 
 msgctxt "#30435"
 msgid "Mouse Dead Zone (X)"
-msgstr ""
+msgstr "Zona Muerta del Ratón (X)"
 
 msgctxt "#30436"
 msgid "Mouse Dead Zone (Y)"
-msgstr ""
+msgstr "Zona Muerta del Ratón (Y)"
 
 msgctxt "#30437"
 msgid "Mouse Offset (X)"
-msgstr ""
+msgstr "Desplazamiento del Ratón (X)"
 
 msgctxt "#30438"
 msgid "Mouse Offset (Y)"
-msgstr ""
+msgstr "Desplazamiento del Ratón (Y)"
 
 msgctxt "#30439"
 msgid "Mouse Response Curve (X)"
-msgstr ""
+msgstr "Curva de Respuesta del Ratón (X)"
 
 msgctxt "#30440"
 msgid "Mouse Response Curve (Y)"
-msgstr ""
+msgstr "Curva de Respuesta del Ratón (Y)"
 
 msgctxt "#30441"
 msgid "Skip blits whose inputs are provably unchanged since an identical earlier blit (some titles re-render the same scene every engine cycle while the player is idle). Output is bit-identical by construction. Enabled per title via the enhancement database; not available for CD content. 'Verify' never skips -- it runs every would-be skip and logs any divergence, for validating new titles."
-msgstr ""
+msgstr "Omite los blits cuyas entradas no han cambiado de forma demostrable desde un blit idéntico anterior (algunos títulos vuelven a renderizar la misma escena en cada ciclo del motor mientras el jugador está inactivo). La salida es idéntica bit a bit por diseño. Se activa por título mediante la base de datos de mejoras; no disponible para contenido en CD. 'Verificar' nunca omite nada -- ejecuta cada blit que se omitiría y registra cualquier diferencia, para validar títulos nuevos."
 
 msgctxt "#30442"
 msgid "GameDrive SD Card Timing (Developers)"
-msgstr ""
+msgstr "Temporización de la Tarjeta SD de GameDrive (Desarrolladores)"
 
 msgctxt "#30443"
 msgid "For homebrew developers: make the GameDrive's SD card calls take as long as they do on a console (measured on an NTSC Jaguar: a read costs about 1 ms a call plus 3.3 us a byte, some 300 KB a second; a seek 3.7 ms; an open 7 ms). Off, they complete at once, so a program that reads the card while it runs looks faster here than it is. Interrupts run during a call, as on the console. Takes effect when the program next installs the GameDrive BIOS, normally at its start."
-msgstr ""
+msgstr "Para desarrolladores de homebrew: hace que las llamadas a la tarjeta SD del GameDrive tarden lo mismo que en una consola (medido en una Jaguar NTSC: una lectura cuesta unos 1 ms por llamada más 3.3 us por byte, unos 300 KB por segundo; una búsqueda, 3.7 ms; una apertura, 7 ms). Desactivado, se completan al instante, así que un programa que lee la tarjeta mientras se ejecuta parece aquí más rápido de lo que es. Las interrupciones se ejecutan durante una llamada, como en la consola. Surte efecto la próxima vez que el programa instala la BIOS del GameDrive, normalmente al iniciarse."
 
 msgctxt "#30444"
 msgid "Hardware Hazard Checks (Developers)"
-msgstr ""
+msgstr "Comprobaciones de Riesgos del Hardware (Desarrolladores)"
 
 msgctxt "#30445"
 msgid "For homebrew developers: watch for code the Atari documentation says is unreliable on a real console, which this core otherwise runs cleanly. 'Warn' logs each place once and changes nothing. 'Strict' also makes it fail the way the console can, so a hazard shows up here instead of only on hardware. Checked now: a GPU/DSP flags store in the delay slot of a taken jump that switches the register bank (the branch target can run in the old bank; JTRM v8 p.140), an indexed load/store in a jump's delay slot with interrupts enabled (warned only), and GameDrive calls the real cartridge hangs on (a read into a buffer not on a 4-byte boundary, a read past the end of a file, a sixth open file, a second debug string with nothing reading the USB port). Leave Off for playing games."
-msgstr ""
+msgstr "Para desarrolladores de homebrew: vigila el código que según la documentación de Atari no es fiable en una consola real, que este núcleo, por lo demás, ejecuta sin problemas. 'Advertir' registra cada punto una vez y no cambia nada. 'Estricto' además lo hace fallar como puede fallar la consola, para que el riesgo aparezca aquí y no solo en el hardware. Se comprueba actualmente: un almacenamiento de flags de GPU/DSP en el delay slot de un salto tomado que cambia el banco de registros (el destino del salto puede ejecutarse en el banco antiguo; JTRM v8 p.140), una carga/almacenamiento indexado en el delay slot de un salto con las interrupciones activadas (solo advertencia), y las llamadas al GameDrive en las que se cuelga el cartucho real (una lectura en un búfer que no está alineado a 4 bytes, una lectura más allá del final de un archivo, un sexto archivo abierto, una segunda cadena de depuración sin nada leyendo el puerto USB). Dejar en Apagado para jugar."
 
 msgctxt "#30446"
 msgid "Warn"
-msgstr ""
+msgstr "Advertir"
 
 msgctxt "#30447"
 msgid "Strict"
-msgstr ""
+msgstr "Estricto"
 
 msgctxt "#30448"
 msgid "Charge the GPU and 68000 realistic DRAM access time once they leave their local buses, pacing hardware-timed games (Doom-class) closer to real hardware. Each processor pays only its own costs, so relative CPU/GPU timing is preserved. Still being calibrated. 'Measured' uses 68000 bus and Object Processor costs fitted to a real NTSC Jaguar (jaguar-hw-probe). Switches off DSP Idle-Loop Fast-Forward while enabled."
-msgstr ""
+msgstr "Aplica a la GPU y al 68000 un tiempo de acceso a DRAM realista cuando salen de sus buses locales, lo que acerca al hardware real el ritmo de los juegos temporizados por hardware (tipo Doom). Cada procesador paga solo sus propios costes, así que se conserva la temporización relativa CPU/GPU. Todavía se está calibrando. 'Medido' usa costes del bus del 68000 y del Object Processor ajustados a una Jaguar NTSC real (jaguar-hw-probe). Desactiva el Avance Rápido de Bucles de Espera del DSP mientras está activado."
 
 msgctxt "#30449"
 msgid "Measured (real Jaguar)"
-msgstr ""
+msgstr "Medido (Jaguar real)"
 
 #~ msgctxt "#30006"
 #~ msgid "Port 1 > Numpad Buttons to Keyboard Keys"
