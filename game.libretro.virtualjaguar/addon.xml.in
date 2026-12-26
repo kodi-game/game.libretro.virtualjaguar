@@ -27,6 +27,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Atari - Jaguar (Virtual Jaguar)</summary>
 		<summary lang="cs_CZ">Atari - Jaguar (Virtual Jaguar)</summary>
 		<summary lang="da_DK">Atari - Jaguar (Virtual Jaguar)</summary>
 		<summary lang="en_GB">Atari - Jaguar (Virtual Jaguar)</summary>
@@ -36,6 +37,7 @@
 		<summary lang="ru_RU">Atari — Jaguar (Virtual Jaguar)</summary>
 		<summary lang="sv_SE">Atari - Jaguar (Virtual Jaguar)</summary>
 		<summary lang="zh_CN">雅达利 - Jaguar（Virtual Jaguar）</summary>
+		<description lang="ca_ES">Virtual Jaguar és un emulador de la consola de videojocs Atari Jaguar.[CR][CR]Es basa en el codi publicat per David Raingeard (Cal2) del que havia estat Potato Emulation.</description>
 		<description lang="cs_CZ">Virtual Jaguar je emulátor herní konzole Atari Jaguar.[CR][CR]Vychází z kódu, který uvolnil David Raingeard (Cal2) z někdejšího Potato Emulation.</description>
 		<description lang="da_DK">Virtual Jaguar er en emulator til Atari Jaguar videospilkonsollen.[CR][CR]Baseret på kode udgivet af David Raingeard (Cal2) af det, der plejede at være Potato Emulation.</description>
 		<description lang="de_DE">Virtual Jaguar ist ein Emulator für die Videospielkonsole Atari Jaguar, der auf dem von David Raingeard (Cal2) veröffentlichten Code der ehemaligen Potato Emulation basiert.</description>
